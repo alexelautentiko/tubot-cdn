@@ -220,3 +220,21 @@
   .final .rc-final h2 { margin: 0 auto 26px; }
   .rc-final .qr-card { display: none; } /* en el móvil un QR no se puede escanear: queda el botón */
 }
+
+/* ============================================================
+   Casos de clientes con nombre (portada, /recepcionista-ia y las páginas por sector)
+   ============================================================ */
+.rc-cases-named { max-width: 980px; margin: 44px auto 0; }
+.rc-cn-lead { margin: 0 0 14px; font-size: 14px; font-weight: 800; color: var(--muted); text-align: center; }
+.rc-cases-named ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.rc-cases-named a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 22px 24px; text-align: left; text-decoration: none; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg); transition: border-color .2s var(--ease); }
+.rc-cases-named a:hover { border-color: var(--muted); }
+.rc-cases-named b { font-size: 18px; font-weight: 800; }
+.rc-cases-named span { font-size: 14.5px; line-height: 1.45; color: var(--muted); }
+.rc-cases-named .rc-cn-go { margin-top: auto; padding-top: 8px; font-size: 13px; font-weight: 700; }
+.rc-cases-named .rc-cn-go::after { content: " \2197"; }
+.rc-cases-named a:hover .rc-cn-go { color: var(--text); }
+@media (max-width: 760px) {
+  .rc-cases-named ul { grid-template-columns: 1fr; gap: 12px; }
+  .rc-cases-named a { padding: 18px 20px; }
+}

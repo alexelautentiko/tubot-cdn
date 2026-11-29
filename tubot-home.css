@@ -111,3 +111,18 @@
 @container (max-width: 261px) {
   .hm-ads .bv-row { flex-direction: column; align-items: flex-start; gap: 3px; }
 }
+
+/* ============================================================
+   FICHA: EL RETRATO SIGUE AL SECTOR (Andrés en plagas, que es el sector por defecto;
+   el retrato general en los demás). tubot-home.js pone data-sector en <html>.
+   ============================================================ */
+.rc-ficha-ava .hm-ava-otros { display: none; }
+html[data-sector]:not([data-sector="plagas"]) .rc-ficha-ava .hm-ava-plagas { display: none; }
+html[data-sector]:not([data-sector="plagas"]) .rc-ficha-ava .hm-ava-otros { display: block; }
+
+/* ============================================================
+   Enlaces a las páginas por sector, debajo del selector
+   ============================================================ */
+.hm-sector-more { margin: 0; font-size: 13px; line-height: 1.5; color: var(--soft); text-align: center; text-wrap: balance; }
+.hm-sector-more a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.hm-sector-more a:hover { color: var(--text); }

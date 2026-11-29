@@ -79,6 +79,23 @@
 @media (max-width: 600px) { .cl-bi .rc-insights { display: flex; } }
 
 /* ============================================================
+   FICHA CON CUATRO DATOS (plagas: nombre, experiencia, dónde trabaja y horario)
+   ============================================================ */
+/* subtítulo bajo el titular de la ficha: dos líneas parejas, sin una palabra suelta */
+.cl-sub { text-wrap: balance; }
+/* columnas a la medida de cada dato: "24 horas, todos los días" cabe en una línea */
+.rc-ficha-head.cl-ficha4 { grid-template-columns: auto minmax(0, .8fr) minmax(0, 1.1fr) minmax(0, .9fr) minmax(0, 1.2fr); }
+/* de 761 a 980 px, dos filas de dos para que ningún dato se parta en tres líneas */
+@media (min-width: 761px) and (max-width: 980px) {
+  .rc-ficha-head.cl-ficha4 { grid-template-columns: auto repeat(2, minmax(0, 1fr)); }
+  .cl-ficha4 .rc-ficha-ava { grid-row: span 2; }
+}
+@media (max-width: 760px) {
+  .rc-ficha-head.cl-ficha4 { grid-template-columns: auto minmax(0, 1fr); }
+  .cl-ficha4 .rc-ficha-ava { grid-row: span 4; }
+}
+
+/* ============================================================
    CTA FINAL (titular + una línea + botón, con el QR al lado en escritorio)
    ============================================================ */
 .final .cl-final h2 { margin-bottom: 16px; }

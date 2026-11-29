@@ -36,7 +36,7 @@
       img: 'https://alexelautentiko.github.io/tubot-cdn/assets/plaga-avispas.webp', alt: 'Foto de un nido de avispas bajo el alero de una casa',
       chat: [
         { kind: 'in', photo: true, text: 'Hola, tengo un nido de avispas en la fachada', time: '16:32' },
-        { kind: 'out', text: 'Hola, soy Paula, la asistente de IA. ¿A qué altura está el nido y en qué municipio estás?', time: '16:32', tick: true },
+        { kind: 'out', text: 'Hola, soy Andrés, el asistente de IA. ¿A qué altura está el nido y en qué municipio estás?', time: '16:32', tick: true },
         { kind: 'in', text: 'En un primer piso, en Torrent', time: '16:33', step: 1 },
         { kind: 'out', text: 'Gracias. Retirar el nido en Torrent son 85 €. ¿Te viene bien mañana por la mañana?', time: '16:33', tick: true, step: 2 },
         { kind: 'in', text: 'Sí, perfecto', time: '16:34' },
@@ -521,7 +521,7 @@
           "alt": "Photo of a wasp nest under the eaves of a house",
           "chat": [
             "Hi, I've got a wasp nest on the front of my house",
-            "Hi, I'm Paula, the AI assistant. How high up is the nest and which town are you in?",
+            "Hi, I'm Andrés, the AI assistant. How high up is the nest and which town are you in?",
             "On the first floor, in Torrent",
             "Thanks. Removing the nest in Torrent is €85. Does tomorrow morning suit you?",
             "Yes, perfect",
@@ -1156,7 +1156,7 @@
           "alt": "Foto d'un niu de vespes sota el ràfec d'una casa",
           "chat": [
             "Hola, tinc un niu de vespes a la façana",
-            "Hola, soc la Paula, l'assistent d'IA. A quina alçada és el niu i a quin municipi ets?",
+            "Hola, soc l'Andrés, l'assistent d'IA. A quina alçada és el niu i a quin municipi ets?",
             "En un primer pis, a Torrent",
             "Gràcies. Retirar el niu a Torrent són 85 €. Et va bé demà al matí?",
             "Sí, perfecte",
