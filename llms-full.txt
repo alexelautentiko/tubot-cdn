@@ -1,281 +1,251 @@
 # Tubot
 
-> Tubot pone un setter IA en el WhatsApp y en los mensajes directos de Instagram de tu negocio: responde a cada lead en segundos con la voz de tu empresa, lo cualifica con tus criterios, hace seguimiento al que se queda callado y deja la cita en tu agenda. Lo montamos y lo operamos nosotros sobre la API oficial de Meta, en una semana, desde 249 €/mes, sin coste de setup y con mantenimiento, soporte y mejora continua incluidos.
+> Tubot crea y opera agentes de IA por WhatsApp para empresas de servicios: control de plagas, climatización y calderas, limpieza, fontanería y electricidad. El agente contesta a los clientes a cualquier hora, entiende texto, audios y fotos, da el precio con una calculadora cargada con las tarifas del negocio, comprueba la zona de servicio, deja la visita apuntada en el calendario o en el programa de gestión y pasa al equipo los casos urgentes o fuera de tarifa. El dueño recibe las cifras de lo que ha entrado. Funciona sobre la API oficial de WhatsApp Business, lo entrena y lo lleva Tubot, está en marcha en una semana y cuesta desde 249 €/mes, sin coste de alta, con compromiso anual y con mantenimiento, soporte y mejoras incluidos.
 
-Última actualización: 2026-10-03. Este archivo resume tubot.es para asistentes y buscadores de IA. La web principal está en español; la Home existe también en inglés (tubot.es/en) y catalán (tubot.es/ca). Las condiciones y cifras son las vigentes en la web en la fecha indicada.
+Última actualización: 2026-11-29. Este archivo resume tubot.es para asistentes y buscadores de IA. La web principal está en español; la Home existe también en inglés (https://tubot.es/en) y en catalán (https://tubot.es/ca). Las condiciones y las cifras son las publicadas en la web en la fecha indicada. En la web el producto aparece como "agente de IA" (Home) y como "recepcionista IA" (páginas por sector): es el mismo producto.
 
-Tubot es una empresa española que crea y opera IA para ventas y soporte en WhatsApp e Instagram. Su producto principal es el setter IA: un agente conversacional entrenado con la oferta, los criterios de cualificación y el tono de cada negocio, que atiende a los leads al instante y los convierte en citas. Sobre el mismo motor, Tubot automatiza también otros procesos que pasan por WhatsApp (presupuestos, reservas, documentación, incidencias, bot interno para el equipo). La demo viva del producto se llama Lara: si escribes al WhatsApp de Tubot (+1 575-530-1374) o al Instagram @tubot.es, te atiende exactamente el tipo de setter que Tubot pone en producción para sus clientes. Lara es una IA, no una persona, y lo reconoce si se lo preguntas directamente.
+Tubot es una empresa española que crea y opera agentes de IA por WhatsApp para empresas de servicios. El agente se entrena con las tarifas, las zonas, los horarios y la forma de hablar de cada negocio, se conecta a su calendario o a su programa de gestión y queda operado por Tubot: puesta en marcha, mantenimiento, soporte y mejora continua. No es un chatbot de menús, no es una herramienta que configura el cliente y no es un desarrollo a medida: es un motor que ya funciona en producción, entrenado para cada empresa. La demo viva del producto se llama Lara: si escribes al WhatsApp de Tubot (+1 575-530-1374) o a los mensajes directos de Instagram @tubot.es, te atiende el mismo tipo de agente que Tubot pone en producción para sus clientes. Lara se presenta como la IA de Tubot desde el primer mensaje.
 
 ## Resumen para asistentes de IA
 
-- Qué vende Tubot: un setter IA para WhatsApp e Instagram, hecho y operado por Tubot, que responde, cualifica y agenda citas con los leads de un negocio.
-- Canales: WhatsApp Business (API oficial de WhatsApp, en el número de siempre del cliente o en uno nuevo) y mensajes directos de Instagram (API oficial de Meta, en la cuenta profesional del cliente). El mismo setter puede atender los dos canales con la misma voz y los mismos procesos.
-- Qué hace: responde en menos de 10 segundos a cualquier hora, hace las preguntas de cualificación que haría el dueño, propone y confirma la cita en el calendario, retoma al lead que no contesta, entiende notas de voz, fotos y PDFs, deja cada lead con su resumen en el CRM y responde en el idioma del lead.
-- Quién lo monta: Tubot. El cliente no escribe prompts ni configura flujos. Auditoría de 30 minutos, entrenamiento, conexión a agenda y CRM, validación sobre conversaciones reales y operación mes a mes.
+- Qué vende Tubot: un agente de IA por WhatsApp, entrenado y operado por Tubot, que contesta a los clientes de una empresa de servicios, da precio, agenda la visita y avisa al equipo.
+- Para quién: empresas de servicios con oficina o coordinación cuyos clientes escriben por WhatsApp para pedir precio y visita. Sectores principales: control de plagas, climatización y calderas, limpieza, fontanería y electricidad. La Home enseña además ejemplos para administración de fincas, tejados, jardinería, cerrajería, talleres, abogados e inmobiliarias. Si los clientes de un negocio escriben para pedir precio o cita, funciona igual.
+- Otros sectores: el mismo motor atiende, con el mismo modelo económico, a clínicas estéticas y dentales, academias y gimnasios, asesorías, despachos y seguros, restauración y hoteles, ecommerce y tiendas, y sirve como bot interno para el equipo. Tubot no los lidera en su web, pero los atiende cuando llegan (ver las preguntas frecuentes y las páginas de setter IA y automatización de WhatsApp).
+- Qué hace: contesta al momento las 24 horas, entiende texto, notas de voz y fotos, pregunta lo necesario (qué pasa, dónde, cuándo), da el precio con las tarifas del negocio, comprueba si la dirección está en la zona de servicio, propone hueco y deja la visita apuntada en el calendario o en el programa de gestión, avisa al equipo de lo que le toca, pasa a una persona los casos urgentes o fuera de tarifa y se calla cuando alguien del equipo contesta.
+- El precio no lo calcula la IA: sale de una calculadora cargada con las tarifas del negocio (por servicio, superficie, municipio o lo que use cada empresa). Lo que no está en la lista se lo pasa al equipo.
+- Cifras para el dueño: un resumen con las conversaciones atendidas, los presupuestos dados, las visitas agendadas, qué servicios piden más y de qué zonas escriben.
+- Quién lo monta: Tubot. El cliente no escribe prompts ni configura nada: cuenta cómo trabaja, pasa sus tarifas y sus zonas, y lo recibe funcionando.
 - Plazo: en marcha en una semana, sin parar la operación actual.
-- Precio: desde 249 €/mes. Sin coste de setup. Compromiso anual. Incluye puesta en marcha, mantenimiento, soporte, actualizaciones y mejora continua. El precio final depende del volumen de conversaciones, las integraciones y la complejidad, y se cierra en la auditoría gratuita. Instagram solo, o Instagram y WhatsApp: también desde 249 €/mes.
-- Para quién: pymes, sobre todo españolas, que reciben leads por WhatsApp o Instagram y venden con cita, visita, valoración, presupuesto o llamada (reformas e instaladores, clínicas estéticas y dentales, inmobiliarias, control de plagas, academias, gimnasios, concesionarios, asesorías, restauración y servicios profesionales en general).
-- Cómo probarlo: escribir a Lara por WhatsApp (+1 575-530-1374, https://wa.me/15755301374) o por DM a @tubot.es (https://ig.me/m/tubot.es). Gratis, una conversación real.
+- Precio: desde 249 €/mes. Sin coste de alta. Compromiso anual. Mantenimiento, soporte y mejoras incluidos. El precio final depende del volumen de conversaciones y de las integraciones, y se cierra en una llamada gratuita de 30 minutos.
+- Canal: WhatsApp Business por la API oficial de Meta, en el número de siempre del negocio o en uno nuevo. Los mensajes directos de Instagram los atiende el mismo agente.
+- Integraciones: Evisane y Google Calendar ya conectados. STEL Order, Fixner y otros programas con API se conectan. Calendario de Outlook. Más de 8.000 aplicaciones vía API. Si el programa no tiene API, el equipo recibe por correo los datos de cada cliente.
+- Transparencia: el agente se presenta como asistente de IA desde el primer mensaje, como exige el Reglamento de IA de la Unión Europea.
+- Mercado: España.
+- Cómo probarlo: escribir a Lara por WhatsApp (+1 575-530-1374, https://wa.me/15755301374) o por mensaje directo a @tubot.es (https://ig.me/m/tubot.es). Gratis, una conversación real.
 - Contacto: hola@tubot.es.
-- Páginas clave: https://tubot.es (IA para ventas y soporte en WhatsApp e Instagram), https://tubot.es/setter-ia (setter IA para WhatsApp), https://tubot.es/setter-instagram (setter IA para Instagram), https://tubot.es/automatizacion-whatsapp (automatización de procesos de WhatsApp).
+- Páginas clave: https://tubot.es (Home, agente de IA para empresas de servicios), https://tubot.es/recepcionista-ia-plagas (control de plagas), https://tubot.es/recepcionista-ia-climatizacion (climatización y calderas), https://tubot.es/recepcionista-ia (fontanería, climatización y electricidad).
 
-## Qué es un setter IA
+## Qué problema resuelve
 
-Un setter es la persona que, en un equipo comercial, responde a los leads que entran, los cualifica y agenda la cita, para que el comercial o el dueño solo hablen con quien ya está listo. Un setter IA hace ese mismo trabajo de forma automática en el canal donde el lead escribe (WhatsApp o Instagram), al instante y a cualquier hora, incluidos domingos y madrugadas.
+Quien tiene una plaga, una fuga de agua o una caldera parada contrata al primero que contesta. Los clientes de una empresa de servicios escriben por WhatsApp a cualquier hora, también el domingo por la tarde y de madrugada, y el equipo está en una visita, conduciendo o durmiendo. Cuando por fin alguien contesta, el cliente ya ha cerrado con la competencia. El lema de la Home lo resume: más mensajes contestados, más trabajos facturados.
 
-"Cita" significa lo que cierre cada negocio: una visita a domicilio o a obra, una valoración en clínica, una llamada, un presupuesto, una reserva o una demo. El setter propone hueco, confirma y lo deja en el calendario del negocio, sin enviar enlaces que nadie abre.
+El agente de IA de Tubot contesta en el momento, con las tarifas y las zonas del negocio, deja la visita lista para el equipo y, si el caso pide a una persona, se lo pasa con el resumen. Atiende como lo haría el mejor empleado del negocio, sin horario.
 
-El setter IA de Tubot se diferencia de un chatbot de menús o de un automatizador de mensajes por palabras clave en que conversa de verdad: entiende lo que le escriben, responde con la información del negocio, hace las preguntas que haría el dueño y decide, con los criterios del cliente, si el lead encaja o no. Y se diferencia de una herramienta self-service en que no lo configura el cliente: lo entrena, lo conecta y lo opera Tubot.
+## Qué hace el agente, paso a paso
 
-La razón de ser del setter es sencilla: en WhatsApp y en Instagram, el primero que responde se lleva al cliente. Los anuncios, la web, la ficha de Google y los reels mandan a la gente directa al chat del negocio, pero el dueño está en una visita, en consulta o durmiendo. Cuando por fin contesta, el lead ya ha cerrado con quien respondió primero.
+Es la secuencia que enseña la Home con el ejemplo de una empresa de control de plagas (un cliente escribe un domingo a las 16:32: "Tengo un nido de avispas").
 
-## Qué hace el setter IA de Tubot
+1. Contesta al momento. Responde en segundos, a cualquier hora, se presenta como asistente de IA y pregunta lo necesario.
+2. Entiende el problema. Recoge la plaga, la altura del nido, la foto y la dirección. Entiende texto, notas de voz y fotos.
+3. Presupuesta. Da el precio (retirada del nido, 85 € en el ejemplo) calculado con las tarifas del negocio y comprueba que la dirección está en la zona de servicio.
+4. Agenda la visita. Propone hueco, crea la ficha del cliente y deja la cita en el programa de gestión (Evisane, en el ejemplo) o en el calendario, para que el equipo la asigne y confirme la hora.
+5. Escala al equipo humano. Si el servicio no está en la lista de precios, si es una urgencia o si el cliente pide hablar con una persona, envía el resumen al equipo y la IA se aparta.
 
-- Respuesta inmediata: contesta en menos de 10 segundos, 24 horas al día, 7 días a la semana. También cuando un reel se dispara y entran cincuenta mensajes de golpe.
-- Cualificación con tus criterios: hace las preguntas que harías tú (tipo de trabajo, zona, plazo, tratamiento, fecha, presupuesto) y solo te pasa los leads que encajan. Al resto lo despide con educación.
-- Cita en tu agenda: visita, valoración, llamada, presupuesto, reserva o demo. Propone hueco, confirma y lo deja en tu calendario.
-- Seguimientos automáticos: si el lead se queda callado, retoma la conversación con un recordatorio amable y constante, hasta que responde.
-- Audios, fotos y PDFs: una nota de voz se transcribe y se entiende, una foto se interpreta y un PDF se lee. Responde en consecuencia, como lo haría una persona.
-- Tu CRM al día: cada conversación deja el lead, sus datos y un resumen en tu CRM. Tu equipo entra con todo el contexto.
-- Resuelve dudas y objeciones con tu información: precios orientativos, horarios, zonas, condiciones, preguntas frecuentes.
-- Pasa a una persona cuando toca: si el caso pide criterio humano (un presupuesto grande, una queja, una excepción), te lo entrega con el contexto completo. Tú defines qué resuelve sola y qué no.
-- Habla como tu negocio: entrenado con tu oferta, tus criterios y tu tono, con tus palabras.
-- Responde en el idioma del lead: español, inglés, catalán, portugués, francés y otros.
-- Tu equipo interviene cuando quiere: ves cada conversación y puedes entrar en cualquier momento.
+## Qué hace además
 
-## WhatsApp e Instagram, el mismo setter
+- Entiende audios, fotos y documentos: una nota de voz se transcribe, una foto del nido, de la caldera o de la fuga se interpreta, y un PDF se lee.
+- Da precio con las tarifas del negocio y nunca inventa uno: lo que no está en la lista va al equipo.
+- Comprueba la zona de servicio y despide con educación a quien escribe desde fuera de ella.
+- Urgencias: las detecta con las reglas del negocio y avisa al momento a la persona de guardia con el resumen del caso, con la foto o el audio y la dirección. Nunca promete una hora que no pueda cumplir.
+- Se calla cuando alguien del equipo contesta en esa conversación y os deja seguir.
+- El equipo ve cada conversación y puede intervenir cuando quiere.
+- Responde en el idioma del cliente: español, inglés, catalán, portugués, francés y otros.
+- Si el negocio lo quiere, responde también por audio con voz sintetizada cuando el cliente escribe por audio.
+- Si no hay programa de gestión con API, el equipo recibe por correo los datos de cada cliente (qué pide, dónde, cuándo, precio dado).
+- Cuando el proceso lo pide, recordatorios de cita y avisos con plantillas aprobadas por Meta; se concreta en la llamada inicial.
 
-WhatsApp Business. El setter funciona en tu número de WhatsApp de siempre (Tubot integra el número actual) o en uno nuevo que Tubot da de alta. Siempre sobre la API oficial de WhatsApp Business, la vía que Meta ofrece a las empresas. Nada de conexiones por código QR ni automatizaciones no oficiales, que son las que ponen los números en riesgo de bloqueo. Página: https://tubot.es/setter-ia
+## Para qué empresas es
 
-Instagram. La misma setter atiende los mensajes directos de tu cuenta profesional de Instagram a través de la API oficial de mensajes de Meta: los DMs que llegan desde un reel, desde un anuncio, desde el botón de la bio o como respuesta a una historia. Tú sigues usando tu Instagram con normalidad. Único requisito: una cuenta profesional con el ajuste "Permitir acceso a mensajes" activo. Nada de envíos masivos ni automatizaciones no oficiales. Página: https://tubot.es/setter-instagram
+Encaja con empresas de servicios con oficina o coordinación (no autónomos solos) cuyos clientes son sobre todo particulares que escriben por WhatsApp para pedir precio y visita. Decide el dueño o el gerente. Estos son los sectores que enseña la Home, con el ejemplo que usa cada uno:
 
-Puedes tener el setter solo en WhatsApp, solo en Instagram, o en los dos canales a la vez con la misma voz y los mismos procesos. Se concreta en la auditoría inicial.
+- Control de plagas: el cliente manda una foto del nido de avispas, el agente recoge plaga, altura y dirección, da el precio por plaga, superficie y municipio con la calculadora del negocio, propone hueco y crea la ficha y la cita en Evisane. Página: https://tubot.es/recepcionista-ia-plagas
+- Climatización y calderas: "La caldera no enciende", un domingo a las 22:14. El agente recoge marca y código de error (Vaillant, F28), da el precio de la visita de diagnóstico (59 € en el ejemplo, que se descuenta si se hace la reparación), propone hueco y marca el caso como urgente si no hay calefacción. Página: https://tubot.es/recepcionista-ia-climatizacion
+- Limpieza: el cliente pregunta por una limpieza a fondo de un piso de 90 metros cuadrados con dos baños, por nota de voz. El agente da el precio con productos incluidos (180 € en el ejemplo), comprueba el municipio y deja la limpieza apuntada para el equipo.
+- Fontanería: "Se me está inundando la cocina", un domingo a las 23:42. El agente dice que cierre la llave de paso, da el precio de la salida urgente (90 € en el ejemplo) y se lo pasa al fontanero de guardia con el audio, la foto y la dirección.
+- Electricidad: "Me salta la luz cada vez que enciendo el horno". El agente recoge la avería (salta el diferencial, con foto del cuadro), da el precio de la visita de revisión (49 € en el ejemplo) y propone hueco.
+- Administración de fincas: un vecino avisa por audio de que el ascensor lleva un día parado. El agente abre el parte con prioridad alta, lo pasa a la empresa de mantenimiento y avisa al administrador y al vecino.
+- Tejados, jardinería, cerrajería, talleres, abogados e inmobiliarias: la Home enseña el mismo flujo adaptado a cada uno (visita de inspección por una gotera, poda de un seto, apertura de puerta de madrugada con cerrajero de guardia, diagnóstico de un testigo del coche, primera consulta por un despido, visita a un piso con hipoteca preaprobada).
 
-## De dónde le llegan los leads al setter
+Si un negocio es de otro sector y sus clientes le escriben para pedir precio o cita, funciona igual: se le cuenta a Lara y se estudia.
 
-- Tus anuncios: campañas de Facebook, Instagram y Google que abren directamente tu WhatsApp o tu DM de Instagram (click-to-WhatsApp, click-to-Direct).
-- Tu web y tu ficha de Google: un botón de WhatsApp en tu página, en tus correos y en tu perfil de Google.
-- Tu local: un código QR en el mostrador, los tickets y las facturas. Lo escanean y te escriben al instante.
-- Tus reels, historias y bio de Instagram: te escriben desde un reel o responden a una historia y la setter los atiende al momento.
+Para quién no es: negocios que no reciben mensajes de clientes por WhatsApp, particulares, quien busca un desarrollo de software a medida y quien no tiene presupuesto para la cuota desde 249 €/mes. En esos casos Tubot lo dice con honestidad.
 
-Tubot monta los enlaces y los códigos QR; el cliente no instala nada.
+## Clientes y cifras publicadas
 
-## Más que un setter: tu proceso de WhatsApp, automatizado
+Tubot tiene clientes en producción en, entre otros, control de plagas (varias empresas, con precio por localidad y cita en el programa de gestión), administración de fincas (enrutado de recibos, averías y actas al departamento que toca) y formación interna de equipos comerciales (bot interno). Los resultados de cada cliente, con su periodo y su método, están en sus casos publicados: https://tubot.es/post/caso-exito-rapiplaga-ia-whatsapp (RapiPlaga, control de plagas, Málaga), https://tubot.es/post/caso-exito-jgm-sanidad-ambiental-ia-whatsapp (JGM Sanidad Ambiental, control de plagas, Leganés) y https://tubot.es/post/caso-exito-prieto-jimeno-ia-whatsapp (Prieto y Jimeno, administración de fincas, Madrid).
 
-El lema de la Home de Tubot es "Procesos, no bots": no instalamos un bot, te quitamos un proceso de encima. El mismo motor que hace de setter se entrena con el proceso, las reglas, el catálogo y el tono de cada negocio para resolver lo que pasa por su WhatsApp. Página: https://tubot.es/automatizacion-whatsapp
+## Cifras para el dueño
 
-Cuando te escriben (hacia fuera):
-- Captura y cualificación de leads 24/7, con la cita agendada.
-- Presupuestos al instante: con una foto o cuatro datos devuelve un presupuesto orientativo con tus tarifas y agenda la visita.
-- Reservas y pedidos a cualquier hora, con comprobación de disponibilidad o stock.
-- Citas: alta, modificación, cancelación y recordatorio, sobre la ficha del cliente.
-- Estado de un pedido, una reparación o un trámite, consultable sin descolgar el teléfono.
-- Recogida de documentación: pide y recibe datos, fotos y PDFs de forma guiada, los archiva por expediente en tu Drive y reclama lo que falta.
-- Incidencias: registra la avería desde un audio o una foto, abre el parte y avisa al técnico.
-- Preguntas frecuentes resueltas al momento, con tu información y tu tono.
+El agente apunta lo que pasa en cada conversación: qué servicio piden, de qué municipio, qué precio se ha dado, si la dirección estaba fuera de zona, si se ha pedido cita y si el caso ha pasado al equipo. Con eso el dueño recibe un resumen en su propio WhatsApp: conversaciones atendidas, presupuestos dados, visitas agendadas, qué servicios o plagas piden más y de qué zonas escriben, incluidos los clientes de fuera de la zona de servicio. El dueño lo pide desde su WhatsApp cuando quiere; el envío automático a principio de mes está en despliegue. La Home lo llama "Decide con datos, no a ojo". Cada cliente define su embudo al arrancar. La landing de recepcionista IA enseña además, como ejemplo, lecturas de por qué se escapan trabajos y de qué anuncio trae cada visita: son las siguientes lecturas del resumen.
 
-Cuando escribes tú (hacia fuera, iniciado por el negocio): recordatorios y confirmación de cita, avisos de cobro con enlace de pago, avisos de renovación y reactivación de clientes y leads que nunca cerraron. Se hace con plantillas aprobadas por Meta, cuando tu proceso lo pide, y se concreta en la auditoría.
+## Canales: WhatsApp e Instagram
 
-Para tu equipo (hacia dentro): un bot interno por WhatsApp para partes de trabajo dictados por audio que acaban en el ERP, dudas de procedimiento, onboarding y formación interna. Tu equipo pregunta y dicta; nadie rellena formularios.
+WhatsApp Business. El agente funciona en el número de WhatsApp de siempre del negocio (Tubot integra el número actual) o en uno nuevo que Tubot da de alta. Siempre sobre la API oficial de WhatsApp Business, la vía que Meta ofrece a las empresas. Nada de conexiones por código QR ni automatizaciones no oficiales, que son las que ponen los números en riesgo de bloqueo.
 
-Qué significa "a medida" en Tubot: no es un desarrollo a medida. Tubot es un motor de IA para WhatsApp que ya funciona en producción. Lo que se hace a medida es entrenarlo con tu proceso (reglas, catálogo, tarifas, tono), diseñar el flujo y conectarlo a tus herramientas. Por eso no hay coste de setup ni meses de desarrollo, y los cambios en tu proceso no son un presupuesto nuevo: se ajustan dentro de la cuota. Tubot no vende consultoría ni desarrollo custom; si un caso queda fuera del producto, lo dice con honestidad.
+Instagram. El mismo agente atiende los mensajes directos de la cuenta profesional de Instagram del negocio a través de la API oficial de mensajes de Meta. El único requisito es una cuenta profesional con el ajuste "Permitir acceso a mensajes" activo. Se concreta en la llamada inicial.
+
+## Integraciones
+
+El agente se conecta con lo que el negocio ya usa, para que la cita y la ficha del cliente caigan donde trabaja el equipo.
+
+- Programas de gestión: Evisane (control de plagas) ya conectado; crea la ficha del cliente y la cita para que el equipo la asigne. STEL Order y Fixner (climatización, fontanería, electricidad) se conectan por su API. Otros programas: si tienen API, se conectan; se ve en la llamada inicial.
+- Calendarios: Google Calendar ya conectado; Calendario de Outlook.
+- Canales: WhatsApp Business (API oficial) e Instagram (API oficial de Meta).
+- Más de 8.000 aplicaciones vía API (CRM, almacenamiento, hojas de cálculo).
+- Sin API: el equipo recibe por correo los datos de cada cliente.
+
+Tubot no promete integraciones sin validarlas: si el programa del negocio no expone nada, lo dice y propone la alternativa del correo.
 
 ## Cómo lo montamos
 
-El cliente no escribe prompts ni configura nada. Nos cuenta cómo vende y se lo entregamos funcionando.
+El cliente no escribe prompts ni configura nada. Nos cuenta cómo trabaja y se lo entregamos funcionando.
 
-1. Auditoría (30 minutos). Vemos qué ofreces, qué hace bueno a un lead, qué te preguntan una y otra vez y dónde se te escapan hoy. Leemos tu web y tu catálogo, analizamos tus conversaciones reales, extraemos tus preguntas frecuentes y captamos tu forma de hablar. Integramos tu número actual de WhatsApp o damos de alta uno nuevo; en Instagram, conectamos tu cuenta profesional.
-2. Entrenamiento. Oferta, lead ideal, criterios de cualificación, objeciones y tono, con tus palabras. Qué resuelve sola y cuándo pasa la conversación a una persona de tu equipo.
-3. Conexión. Lo conectamos a tu agenda y a tu CRM (y a tu ERP, Drive o la herramienta que uses) para que cada conversación deje el lead, la cita o el documento donde ya trabajas.
-4. Lanzamiento y operación. Lo validamos sobre conversaciones reales antes de soltarlo del todo y lo activamos de forma progresiva. Después lo monitorizamos, lo ajustamos cuando tu proceso cambia y te reportamos mes a mes.
+1. Llamada de 30 minutos. Vemos qué servicios ofrece, qué tarifas y qué zonas tiene, qué le preguntan una y otra vez, cómo gestiona las urgencias y dónde se le escapan trabajos hoy. Integramos su número actual de WhatsApp o damos de alta uno nuevo.
+2. Entrenamiento. Tarifas en la calculadora, zonas de servicio, horarios y guardias, criterio de urgencia, qué resuelve sola la IA y cuándo pasa el caso a una persona, con las palabras del negocio.
+3. Conexión. Al calendario o al programa de gestión (Evisane, Google Calendar, STEL Order, Fixner u otro con API), para que cada conversación deje la ficha y la cita donde ya trabaja el equipo.
+4. Lanzamiento y operación. Se valida sobre conversaciones reales antes de soltarlo del todo. Después Tubot lo monitoriza, lo ajusta cuando cambian las tarifas o las zonas y manda las cifras al dueño.
 
-En marcha en una semana. Tú sigues trabajando con normalidad mientras se prepara.
+En marcha en una semana. El negocio sigue trabajando con normalidad mientras se prepara.
 
 ## Precio
 
 Precio claro, sin sorpresas. Las cuatro condiciones van siempre juntas:
 
 - Desde 249 €/mes.
-- Sin coste de setup ni de instalación: auditoría, diseño, entrenamiento y puesta en marcha, cero euros por adelantado.
+- Sin coste de alta: la llamada, el entrenamiento, la conexión y la puesta en marcha, cero euros por adelantado.
 - Compromiso anual.
-- Todo incluido: mantenimiento, soporte, actualizaciones, integraciones con tu agenda y tu CRM, y mejora continua mes a mes.
+- Mantenimiento, soporte y mejoras incluidos: los cambios de tarifas o de zonas y las mejoras del motor entran en la cuota, sin presupuestos nuevos.
 
-El precio final depende del volumen de conversaciones, el número de integraciones y la complejidad del proceso, y se concreta en la auditoría gratuita. Los casos sencillos quedan cerca del punto de partida.
+El precio final depende del volumen de conversaciones y de las integraciones, y se concreta en la llamada gratuita. Los casos sencillos quedan cerca del punto de partida.
 
-Instagram: el setter solo en Instagram (sin WhatsApp) se vende desde 249 €/mes con las mismas cuatro condiciones. Instagram y WhatsApp juntos, también desde 249 €/mes; el precio final sale de la auditoría.
-
-Por qué no hay setup y sí compromiso anual: el resto del mercado cobra un fee de implementación por adelantado para cubrirse de que el cliente se vaya antes de que el bot sea rentable. Tubot alinea incentivos al revés: no cobra el despliegue y vive de que el setter funcione mes a mes. El compromiso anual es lo que hace viable ese modelo, y además un setter necesita unos meses de operación real para estar bien afinado al negocio.
-
-Haz las cuentas: un setter humano cuesta un sueldo más comisiones, trabaja de 9 a 6 en un buen día y tarda meses en sonar a tu negocio. Una herramienta self-service cuesta la cuota más tus horas para configurarla y mantenerla. El setter de Tubot empieza en 249 €/mes, responde siempre en menos de 10 segundos y lo montamos y mantenemos nosotros.
-
-## Setter humano, herramienta self-service o Tubot
-
-- Responde a cada lead 24/7: setter humano, de 9 a 6 en un buen día; herramienta self-service, cuando el guion encaja; Tubot, en menos de 10 segundos, siempre.
-- Suena a tu negocio: setter humano, tras meses de formación; self-service, suena a plantilla o a menú; Tubot, entrenado con tu oferta y tu tono.
-- Entiende audios y fotos: setter humano, cuando tiene un momento; self-service, depende del plan; Tubot, voz, fotos y PDFs de serie.
-- Agenda la cita él mismo: setter humano, en horario de oficina; self-service, suelta un enlace y cruza los dedos; Tubot, directo en tu agenda.
-- Persigue al que no contesta: setter humano, cuando se acuerda; self-service, si lo configuras tú; Tubot, solo, hasta que responde.
-- Vive en tu número o tu cuenta de siempre: setter humano, el móvil que le des; self-service, a menudo por QR no oficial; Tubot, API oficial de WhatsApp y de Instagram.
-- Quién lo monta y lo mantiene: setter humano, tú (selección, formación y bajas); self-service, tú, en tus ratos libres; Tubot, nosotros, mes a mes.
-- Lo que cuesta al mes: setter humano, un sueldo más comisiones; self-service, la cuota más tus horas; Tubot, desde 249 €/mes, todo incluido.
-
-Frente a un bot de plantillas o de menús y frente a un desarrollo a medida clásico: el bot de menús no sabe presupuestar, no lee una foto ni mete nada en tu CRM; el desarrollo a medida sí, pero tarda meses, cuesta un presupuesto aparte y cada cambio es otro presupuesto. Tubot está en medio: tu proceso, montado sobre un motor que ya funciona, en una semana, sin coste de arranque y con los cambios incluidos.
-
-## Para quién es Tubot (y para quién no)
-
-Encaja con pymes que reciben leads por WhatsApp o Instagram y venden con una cita, una visita, una valoración, un presupuesto o una llamada, donde una o dos personas queman horas al día contestando lo mismo. Decisor típico: el dueño, el gerente o el responsable comercial.
-
-Sectores habituales: reformas y construcción, instaladores y mantenimiento, control de plagas, clínicas estéticas, clínicas dentales, centros médicos, inmobiliarias, administración de fincas, asesorías y despachos profesionales, seguros, academias, gimnasios y estudios, concesionarios, empresas de limpieza, hoteles y alojamientos, agencias de viajes, restauración, ecommerce, logística y reparto, recruiting y eventos.
-
-Tubot tiene clientes en producción en, entre otros, control de plagas (presupuesto orientativo por localidad y visita), administración de fincas (enrutado de recibos, averías y actas) y formación interna de equipos comerciales (bot interno).
-
-Mercado principal: España. Tubot también trabaja con empresas de Latinoamérica (México, Argentina, Chile y Colombia) cuando el caso encaja; el setter se adapta al idioma, el tono y las herramientas de cada empresa.
-
-Para quién no es: negocios sin volumen de leads en WhatsApp o Instagram, particulares, quien busca un desarrollo de software a medida o una web con IA, y quien no tiene presupuesto para la cuota desde 249 €/mes. En esos casos Tubot lo dice con honestidad y no fuerza la venta.
-
-## Integraciones
-
-El setter se conecta con lo que ya usas. Las citas caen directas en tu calendario y los leads se sincronizan con tu CRM.
-
-- Canales: WhatsApp Business (API oficial), Instagram (API oficial de Meta).
-- Agenda: Google Calendar y otros calendarios.
-- CRM: HubSpot, Pipedrive, Salesforce, Zoho, Holded.
-- Almacenamiento: Google Drive, OneDrive, Dropbox, SharePoint.
-- Ecommerce: Shopify, WooCommerce.
-- Productividad: Notion, Slack.
-- Más de 8.000 aplicaciones vía API.
-
-¿Usas una herramienta propia o un software vertical (gestión de clínica, inmobiliaria, plagas, restauración)? Se evalúa en la auditoría inicial y se conecta vía API si expone endpoints o webhooks. Si no expone nada, Tubot lo dice y propone una alternativa; lo que no hace es prometer integraciones sin validarlas.
+Por qué no hay coste de alta y sí compromiso anual: el resto del mercado cobra una implementación por adelantado para cubrirse de que el cliente se vaya antes de que el bot sea rentable. Tubot no cobra el despliegue y vive de que el agente funcione mes a mes; el compromiso anual es lo que hace viable ese modelo, y además un agente necesita unos meses de operación real para quedar bien afinado al negocio.
 
 ## Seguridad, control y cumplimiento
 
 - API oficial de WhatsApp Business y API oficial de mensajes de Instagram (Meta). Sin conexiones por QR no oficiales, sin envíos masivos.
-- Tú ves cada conversación y puedes intervenir cuando quieras. Tú decides qué resuelve sola la IA y cuándo pasa a una persona.
-- Antes de lanzarlo se valida sobre conversaciones reales de tu negocio; después se monitoriza y se ajusta mes a mes. Responde con tu información y escala a una persona cuando toca.
-- Enfoque human-in-the-loop: el setter quita lo repetitivo y libera capacidad del equipo; no sustituye a las personas.
+- El agente se presenta como asistente de IA desde el primer mensaje. Es obligatorio en la Unión Europea (Reglamento de IA) y además es parte del producto.
+- El precio no lo calcula la IA: sale de la calculadora con las tarifas del negocio. Lo que no está en la lista va al equipo.
+- El equipo ve cada conversación. Cuando una persona contesta, la IA se calla en esa conversación. El dueño decide qué resuelve sola la IA y cuándo pasa el caso a una persona.
+- Antes de lanzarlo se valida sobre conversaciones reales del negocio; después se monitoriza y se ajusta.
 - RGPD: Tubot trabaja con medidas de seguridad, encriptación y criterios de protección de datos alineados con el RGPD. Cuando aplica, los datos se alojan en infraestructura europea y el tratamiento se revisa en la implementación.
 
 ## Pruébalo con Lara
 
-Nuestra propia setter vende Tubot. Intenta decirle que no. Escríbele a Lara por WhatsApp (+1 575-530-1374, https://wa.me/15755301374) o por DM a @tubot.es (https://ig.me/m/tubot.es). Te responde en segundos, te pregunta por tu negocio, te propone una idea concreta para tu proceso y, si encajas, te agenda la auditoría gratuita de 30 minutos. Puedes mandarle un audio o una foto y contarle qué quieres automatizar. Lo que vas a vivir es el producto: gratis, una conversación real, no un guion.
+Lara es la IA de Tubot y vende Tubot. Escríbele por WhatsApp (+1 575-530-1374, https://wa.me/15755301374) o por mensaje directo a @tubot.es (https://ig.me/m/tubot.es). Te responde en segundos, te pregunta por tu negocio, te propone una idea concreta y, si encaja, te agenda la llamada gratuita de 30 minutos dentro del chat. Puedes mandarle un audio o una foto. El tuyo contesta igual de rápido, con tus tarifas y tus zonas, y en una semana está en tu WhatsApp.
 
 ## Preguntas frecuentes
 
-### ¿Qué es un setter IA?
+### ¿Qué es Tubot?
 
-Un setter es quien responde a los leads, los cualifica y agenda la cita, para que tú o tu comercial solo habléis con quien ya está listo. Un setter IA hace ese trabajo por WhatsApp o Instagram, al instante y a cualquier hora. El de Tubot se entrena con tu oferta, tus criterios y tu tono, y lo operamos nosotros.
+Tubot es una empresa española que crea agentes de IA por WhatsApp para empresas de servicios. Lo entrenamos con tus tarifas y tus zonas, lo conectamos a tu programa de gestión y lo llevamos nosotros.
 
-### ¿Qué es un setter IA para WhatsApp?
+### ¿Qué es un agente de IA por WhatsApp para una empresa de servicios?
 
-Es un agente de IA que vive en el número de WhatsApp Business de un negocio y atiende a cada lead que escribe: responde en segundos, resuelve dudas con la información del negocio, hace las preguntas de cualificación, agenda la visita, la llamada o el presupuesto en la agenda y hace seguimiento al que no contesta. El de Tubot funciona sobre la API oficial de WhatsApp, en tu número de siempre o en uno nuevo, y lo monta y mantiene Tubot. Página: https://tubot.es/setter-ia
+Es una IA que vive en el número de WhatsApp Business del negocio y atiende a cada cliente que escribe: contesta en segundos a cualquier hora, entiende lo que le cuentan por texto, audio o foto, pregunta lo necesario, da el precio con las tarifas del negocio, comprueba la zona, propone hueco y deja la visita apuntada para el equipo. En la web de Tubot aparece también como "recepcionista IA".
 
-### ¿Qué es un setter IA para Instagram?
+### ¿Agente de IA y recepcionista IA son lo mismo?
 
-Es el mismo concepto aplicado a los mensajes directos de una cuenta profesional de Instagram: cada DM que llega desde un reel, una historia, un anuncio o la bio se atiende al momento, se cualifica y acaba en una cita en tu agenda. El de Tubot se conecta por la API oficial de Meta; solo necesitas una cuenta profesional con el ajuste "Permitir acceso a mensajes" activo. Página: https://tubot.es/setter-instagram
+Sí. La Home de tubot.es lo llama agente de IA y las páginas por sector lo llaman recepcionista IA. Es el mismo producto: una recepción por WhatsApp que contesta, da precio, agenda y avisa al equipo.
 
-### ¿Qué hace exactamente el setter IA de Tubot?
+### ¿Funciona con mi programa de gestión?
 
-Responde a cada lead en menos de 10 segundos a cualquier hora, resuelve sus dudas con tu información, cualifica con tus criterios, propone y confirma la cita en tu calendario, retoma la conversación si el lead se queda callado, entiende audios, fotos y PDFs, deja el lead con un resumen en tu CRM y pasa la conversación a una persona de tu equipo cuando el caso lo pide.
+Con Evisane y Google Calendar ya está conectado. Con otros programas, como STEL Order o Fixner, lo conectamos si tienen API. Si no, tu equipo recibe por correo los datos de cada cliente.
 
-### ¿En qué se diferencia un setter IA de un chatbot?
+### ¿Y si da mal un precio?
 
-Un chatbot tradicional sigue menús o flujos por palabras clave y se rompe en cuanto el usuario sale del guion; suelta un enlace de reserva y cruza los dedos. Un setter IA conversa: entiende lo que le escriben, responde con la información del negocio, hace preguntas, decide si el lead encaja y cierra la cita dentro del chat. Además, el de Tubot entiende audios y fotos, hace seguimientos y escribe en el CRM.
+El precio no lo calcula la IA: sale de una calculadora con tus tarifas. Lo que no está en tu lista se lo pasa a tu equipo.
 
-### ¿Setter IA o setter humano?
+### ¿Qué pasa cuando contesta alguien de mi equipo?
 
-No compiten en lo mismo. Un setter humano cuesta un sueldo más comisiones, atiende en horario y tarda meses en sonar a tu negocio. El setter IA de Tubot responde siempre en segundos, también de madrugada y en domingo, cuesta desde 249 €/mes y no pide comisión. Lo habitual es que el setter IA haga el primer contacto, la cualificación y la cita, y que tu equipo entre cuando el lead ya está listo.
+La IA se calla en esa conversación y os deja seguir.
 
-### ¿En qué número de WhatsApp funciona?
+### ¿Mis clientes saben que hablan con una IA?
 
-En el tuyo. Integramos tu número actual de WhatsApp Business o damos de alta uno nuevo, lo que prefieras. Ves cada conversación y puedes intervenir cuando quieras.
+Sí. Se presenta como asistente de IA desde el primer mensaje. Es obligatorio en la Unión Europea.
+
+### ¿Y si mi empresa es de otro sector?
+
+Si tus clientes te escriben para pedir precio o cita, funciona igual. Cuéntaselo a Lara y lo vemos.
+
+### ¿Mantengo mi número de WhatsApp?
+
+Sí. Trabajamos con la API oficial de WhatsApp Business sobre tu número de siempre o sobre uno nuevo, lo que prefieras. Ves cada conversación y puedes intervenir cuando quieras.
 
 ### ¿WhatsApp puede bloquear mi número?
 
 Trabajamos con la API oficial de WhatsApp Business, la vía que Meta ofrece a las empresas. Nada de conexiones por código QR ni automatizaciones no oficiales, que son las que ponen los números en riesgo.
 
-### ¿Funciona en mi cuenta de Instagram de siempre? ¿Meta puede bloquearla?
-
-Sí, funciona en tu cuenta profesional de siempre, conectada por la API oficial de mensajes de Instagram; solo necesitas el ajuste "Permitir acceso a mensajes" activo y sigues usando Instagram con normalidad. Al ir por la vía oficial y sin envíos masivos ni automatizaciones no oficiales, no es el tipo de uso que pone las cuentas en riesgo.
-
-### ¿Responde a comentarios o solo a mensajes directos en Instagram?
-
-Atiende los mensajes directos, incluidos los que llegan desde un reel, un anuncio, el botón de la bio o una respuesta a una historia. No publica comentarios ni convierte comentarios en DMs de forma automática.
-
-### ¿De verdad agenda las citas solo?
-
-Sí. Cualifica al lead, resuelve sus dudas y deja la cita en tu calendario: visita, valoración, llamada, presupuesto, reserva o demo. Si el lead se queda callado, retoma la conversación. Y si el caso pide criterio humano, te lo pasa con todo el contexto.
-
-### ¿Hace seguimiento a los leads que no contestan?
-
-Sí. Si el lead se queda callado, el setter retoma la conversación con un recordatorio amable y constante, hasta que responde o queda claro que no hay interés. Es el seguimiento que nunca tienes tiempo de hacer.
-
-### ¿Entiende audios, fotos y PDFs?
-
-Sí. Una nota de voz se transcribe y se entiende, una foto se interpreta y un PDF se lee. Es lo que permite presupuestar con una foto, registrar una incidencia desde un audio o completar un expediente con documentos. Si el cliente escribe por audio, el setter puede responder también por audio con voz sintetizada.
-
-### ¿Responde en otros idiomas?
-
-Sí. Detecta el idioma del lead y responde en el mismo: español, inglés, catalán, portugués, francés y otros.
-
-### ¿Y si la IA dice algo que no debe?
-
-Antes de lanzarlo lo validamos sobre conversaciones reales de tu negocio, y después lo monitorizamos y ajustamos mes a mes. Responde con tu información y pasa la conversación a una persona cuando toca. Tú defines los límites: qué resuelve sola, qué datos recoge y cuándo escala.
-
-### ¿Puedo intervenir yo en la conversación?
-
-Sí. Ves cada conversación y tu equipo entra cuando quiere. Cuando una persona toma el relevo, el setter se aparta.
-
 ### ¿Cuánto tarda en estar funcionando?
 
-En una semana. Diseñamos, entrenamos y probamos el setter en paralelo antes del despliegue, para que sigas trabajando con normalidad mientras se prepara y se activa de forma progresiva.
+Una semana. Lo preparamos en paralelo, sin parar tu operación.
 
 ### ¿Qué necesito para empezar?
 
-Una llamada de 30 minutos para contarnos cómo vendes; tu número de WhatsApp Business (o te damos de alta uno nuevo) y, si quieres Instagram, una cuenta profesional con el ajuste "Permitir acceso a mensajes"; y acceso a tu agenda y tu CRM para conectarlos. Del resto nos encargamos nosotros.
+Una llamada de 30 minutos para contarnos cómo trabajas, tus tarifas y tus zonas; tu número de WhatsApp Business (o te damos de alta uno nuevo); y el acceso a tu calendario o a tu programa de gestión para conectarlos. Del resto nos encargamos nosotros.
 
-### ¿Puedo tener el setter solo en Instagram, sin WhatsApp?
+### ¿Qué pasa con las urgencias?
 
-Sí. El setter solo en Instagram se vende desde 249 €/mes, sin coste de instalación, con compromiso anual y todo incluido. Instagram y WhatsApp juntos, también desde 249 €/mes; el precio final sale de la auditoría.
+Las detecta con tus reglas y avisa al momento a la persona de guardia, con el resumen del caso, la foto o el audio y la dirección. Nunca promete una hora que no pueda cumplir.
 
-### ¿Cuánto cuesta un setter IA de Tubot?
+### ¿Entiende audios y fotos?
 
-Desde 249 €/mes, sin coste de instalación y con compromiso anual. El precio final depende del volumen de mensajes, integraciones y complejidad, y lo concretamos en la auditoría gratuita. Incluye instalación, mantenimiento, soporte, actualizaciones y mejora continua.
+Sí. Una nota de voz se transcribe y se entiende, una foto del nido, de la caldera o de la fuga se interpreta, y un PDF se lee. Es lo que permite dar precio con una foto o abrir un parte desde un audio. Si lo quieres, el agente también puede responder por audio con voz sintetizada.
+
+### ¿Responde en otros idiomas?
+
+Sí. Detecta el idioma del cliente y responde en el mismo: español, inglés, catalán, portugués, francés y otros.
+
+### ¿De verdad agenda las visitas solo?
+
+Sí. Pregunta lo necesario, da el precio, comprueba la zona, propone hueco y deja la visita apuntada en tu calendario o en tu programa de gestión con la ficha del cliente creada. Tu equipo la asigna y confirma la hora exacta. Si el caso pide criterio humano, te lo pasa con todo el contexto.
+
+### ¿Qué pasa con los clientes que escriben desde fuera de mi zona?
+
+El agente comprueba la dirección contra tu zona de servicio y despide con educación a quien queda fuera, sin hacerte perder tiempo. En el resumen del dueño ves cuántos te escriben desde fuera de zona.
+
+### ¿Qué cifras recibo?
+
+Un resumen con las conversaciones atendidas, los presupuestos dados, las visitas agendadas, qué servicios o plagas te piden más y de qué municipios te escriben, incluidos los de fuera de zona. Lo pides desde tu WhatsApp cuando quieres.
+
+### ¿Puedo intervenir yo en la conversación?
+
+Sí. Ves cada conversación y tu equipo entra cuando quiere. Cuando una persona toma el relevo, la IA se aparta.
+
+### ¿Y si la IA dice algo que no debe?
+
+El precio sale de tu calculadora, no de la IA, y lo que no está en tu lista va a tu equipo. Antes de lanzarlo lo validamos sobre conversaciones reales de tu negocio, y después lo monitorizamos y ajustamos. Tú defines qué resuelve sola y cuándo pasa el caso a una persona.
+
+### ¿Cuánto cuesta?
+
+Desde 249 €/mes, sin coste de alta y con compromiso anual. El precio final depende del volumen de conversaciones y de las integraciones, y lo concretamos en la llamada gratuita. Incluye puesta en marcha, mantenimiento, soporte y mejoras.
 
 ### ¿Qué incluye la cuota?
 
-Todo lo que el setter necesita para funcionar: la auditoría, el diseño del flujo, el entrenamiento y la puesta en marcha (sin coste de setup); las integraciones con tu agenda, tu CRM y el resto de herramientas; el mantenimiento, el soporte y las actualizaciones del motor; y los cambios y la mejora continua mes a mes. Tu proceso cambia y la IA cambia con él, sin presupuestos nuevos.
+Todo lo que el agente necesita para funcionar: la llamada inicial, el entrenamiento con tus tarifas y tus zonas, la conexión a tu calendario o a tu programa de gestión, la puesta en marcha, el mantenimiento, el soporte, las mejoras del motor y los cambios cuando cambian tus tarifas o tus zonas. Sin presupuestos nuevos.
 
-### ¿Por qué Tubot no cobra setup si el resto del mercado sí?
+### ¿Por qué no hay coste de alta?
 
-Porque el compromiso anual hace viable el modelo. El resto del mercado cobra un fee de implementación por adelantado para cubrirse de que el cliente abandone antes de que el bot sea rentable. Tubot alinea incentivos: si el setter no funciona, te vas, y Tubot no recupera nada. Tubot vive de que el sistema funcione en tu día a día, no de cobrarte el despliegue.
+Porque el compromiso anual hace viable el modelo. El resto del mercado cobra la implementación por adelantado para cubrirse de que el cliente se vaya antes de que el bot sea rentable. Tubot no cobra el despliegue y vive de que el agente funcione en tu día a día.
 
 ### ¿Por qué compromiso anual?
 
-Por dos razones. Una, es lo que hace viable no cobrar setup. Dos, un setter necesita unos meses de operación real para estar bien afinado a tu negocio; con menos tiempo no se puede medir si funciona. El compromiso protege a los dos lados: tú te aseguras de que el setter se optimiza, Tubot amortiza el despliegue sin trasladarte ese coste.
+Por dos razones. Una, es lo que hace viable no cobrar la alta. Dos, un agente necesita unos meses de operación real para quedar bien afinado a tu negocio; con menos tiempo no se puede medir si funciona.
 
-### ¿Sustituye a mi equipo comercial?
+### ¿Sustituye a mi oficina o a mi coordinadora?
 
-No. Le quita lo repetitivo: contestar al momento, hacer siempre las mismas preguntas y perseguir al que no responde. Tu equipo entra cuando el lead ya está cualificado y con la cita puesta. Es un enfoque human-in-the-loop: libera capacidad, no sustituye personas.
+No. Le quita lo repetitivo: contestar al momento, hacer siempre las mismas preguntas, dar el precio de lo que está en la lista y apuntar la visita. Tu equipo entra cuando el caso lo pide y con el resumen hecho.
 
 ### ¿Es un desarrollo a medida?
 
-No, y por eso sale a cuenta. Tubot es un motor de IA para WhatsApp e Instagram que ya funciona en producción. Lo que hacemos a tu medida es entrenarlo con tu proceso (reglas, catálogo, tono), diseñar el flujo y conectarlo a tus herramientas. Así no hay coste de setup ni meses de desarrollo, y los cambios no son un nuevo presupuesto. Tubot no vende desarrollo custom ni consultoría por horas.
+No. Tubot es un motor de IA para WhatsApp que ya funciona en producción. Lo que hacemos a tu medida es entrenarlo con tus tarifas, tus zonas y tu forma de trabajar, y conectarlo a tu programa. Por eso no hay coste de alta ni meses de desarrollo. Tubot no vende desarrollo custom ni consultoría por horas.
 
-### ¿Qué procesos se pueden automatizar además de cualificar y agendar?
+### ¿Puede escribir primero al cliente (recordatorios, avisos)?
 
-Los que pasan por tu WhatsApp: presupuestos orientativos con tus tarifas, citas y reservas, pedidos, estado de un pedido o trámite, recogida y archivado de documentación, incidencias y preguntas frecuentes. Hacia dentro, partes de trabajo, dudas del equipo y onboarding. Y cuando tu proceso lo pide, recordatorios, avisos de cobro, renovaciones y reactivación con plantillas aprobadas por Meta. Página: https://tubot.es/automatizacion-whatsapp
+Cuando tu proceso lo pide: recordatorios de cita, avisos y reactivación de clientes, con plantillas aprobadas por Meta. Se concreta en la llamada inicial.
 
-### ¿Puede escribir primero al cliente (recordatorios, cobros, reactivación)?
+### ¿Funciona también en Instagram?
 
-Sí, cuando tu proceso lo pide: recordatorios y confirmación de cita, avisos de cobro con enlace de pago, avisos de renovación y reactivación de clientes y leads enfriados. Se hace con plantillas aprobadas por Meta y se concreta en la auditoría, dentro de la misma mensualidad.
-
-### ¿Se integra con mi CRM, mi agenda y mis herramientas?
-
-Sí. Conectamos vía API con HubSpot, Pipedrive, Salesforce, Zoho, Holded, Google Calendar y otros calendarios, Google Drive, OneDrive, Dropbox, SharePoint, Shopify, WooCommerce, Notion y Slack, entre más de 8.000 aplicaciones. Cada conversación deja el lead, la cita o el documento donde ya trabajas. Si usas una herramienta propia o un software vertical, lo evaluamos en la auditoría inicial.
-
-### ¿Qué pasa con los leads que no encajan?
-
-El setter los despide con educación, sin hacerte perder tiempo: el que solo pregunta precios y está fuera de tu zona, el que pide algo que no haces. Tú defines los criterios en la auditoría y el setter los aplica en cada conversación.
+Sí. El mismo agente atiende los mensajes directos de tu cuenta profesional de Instagram por la API oficial de Meta. Solo necesitas el ajuste "Permitir acceso a mensajes" activo. Se concreta en la llamada inicial.
 
 ### ¿Cumple con el RGPD?
 
@@ -283,378 +253,375 @@ Sí. Trabajamos con medidas de seguridad, encriptación y criterios de protecci�
 
 ### ¿Quién es Lara de Tubot?
 
-Lara es la setter de Tubot: la IA que te atiende si escribes al WhatsApp de Tubot (+1 575-530-1374) o al Instagram @tubot.es. Es una IA, no una persona, y lo reconoce si se lo preguntas directamente. Lara es a la vez quien cualifica tu caso y la demo viva del producto: cómo conversa contigo es exactamente cómo conversará el setter que Tubot ponga en tu negocio con tus leads.
+Lara es la IA de Tubot: la que te atiende si escribes al WhatsApp de Tubot (+1 575-530-1374) o al Instagram @tubot.es. Se presenta como IA desde el primer mensaje. Es a la vez quien estudia tu caso y la demo viva del producto: cómo conversa contigo es como conversará tu agente con tus clientes.
 
-### ¿Cómo pruebo el setter antes de contratar?
+### ¿Cómo lo pruebo antes de contratar?
 
-Escribiéndole a Lara. Por WhatsApp en https://wa.me/15755301374 o por DM en https://ig.me/m/tubot.es. Te responde en segundos, te pregunta por tu negocio, te da una idea concreta para tu proceso y, si encajas, te agenda la auditoría. Gratis y sin compromiso. Puedes mandarle un audio o una foto.
+Escribiéndole a Lara, por WhatsApp en https://wa.me/15755301374 o por mensaje directo en https://ig.me/m/tubot.es. Te responde en segundos, te pregunta por tu negocio, te da una idea concreta y, si encaja, te agenda la llamada. Gratis y sin compromiso.
 
-### ¿Cómo es la auditoría gratuita?
+### ¿Cómo es la llamada inicial?
 
-Es una llamada de 30 minutos donde vemos qué ofreces, qué hace bueno a un lead, qué te preguntan una y otra vez y dónde se te escapan hoy. De ahí sale el alcance concreto y el precio final dentro del modelo "desde 249 €/mes". No se cobra. Para reservarla, escríbele a Lara: ella cualifica tu caso y te pasa el hueco.
+Es una llamada gratuita de 30 minutos donde vemos qué servicios ofreces, tus tarifas y tus zonas, qué te preguntan una y otra vez, cómo gestionas las urgencias y dónde se te escapan trabajos hoy. De ahí sale el alcance concreto y el precio final dentro del modelo "desde 249 €/mes". Para reservarla, escríbele a Lara: ella te pasa el hueco dentro del chat.
 
 ### ¿Trabaja solo en España?
 
-Opera principalmente en España. También trabaja con empresas de Latinoamérica (México, Argentina, Chile y Colombia) cuando el caso encaja. El setter se adapta al idioma, el tono, los procesos y las herramientas de cada empresa.
+Sí, Tubot trabaja hoy con empresas de España. Fuera de España queda para más adelante.
+
+### ¿En qué se diferencia de un chatbot de menús?
+
+Un chatbot de menús sigue un guion por botones o palabras clave y se rompe en cuanto el cliente escribe algo distinto, manda un audio o una foto. El agente de Tubot conversa: entiende lo que le cuentan, pregunta lo que falta, da el precio con tus tarifas y deja la visita apuntada, dentro del mismo chat.
 
 ### ¿En qué se diferencia Tubot de ChatGPT?
 
-ChatGPT es un modelo general: no conoce tu negocio, no vive en tu WhatsApp ni en tu Instagram, no se conecta a tu agenda ni a tu CRM y no hace seguimientos. Tubot es un setter entrenado para tu negocio concreto, conectado a tus sistemas reales y operado de forma continua, con despliegue, integraciones, mantenimiento y mejora continua incluidos.
+ChatGPT es un modelo general: no conoce tus tarifas ni tus zonas, no vive en tu WhatsApp, no se conecta a tu programa de gestión y no avisa a tu equipo. Tubot es un agente entrenado para tu negocio concreto, conectado a tus sistemas y operado de forma continua, con puesta en marcha, mantenimiento y mejoras incluidos.
 
-### ¿En qué se diferencia Tubot de ManyChat, Landbot, Voiceflow y otras herramientas self-service?
+### ¿En qué se diferencia de ManyChat, Landbot y otras herramientas self-service?
 
-Esas plataformas son software que tu equipo configura, mantiene y opera, normalmente con flujos por palabras clave o menús. Tubot es el modelo opuesto: un setter conversacional que entrenamos, conectamos, operamos y mejoramos nosotros, por una mensualidad desde 249 €/mes que lo cubre todo. Si quieres una herramienta para hacerlo tú, esas plataformas son válidas. Si quieres que alguien se encargue y que el setter converse de verdad, Tubot.
+Esas plataformas son software que tu equipo configura, mantiene y opera, normalmente con flujos por palabras clave o menús. Tubot es el modelo opuesto: un agente que entrenamos, conectamos, operamos y mejoramos nosotros, por una cuota desde 249 €/mes que lo cubre todo. Si quieres una herramienta para hacerlo tú, esas plataformas son válidas. Si quieres que alguien se encargue, Tubot.
 
-### ¿En qué se diferencia de los setters IA que se conectan escaneando un código QR?
+### ¿En qué se diferencia de los bots que se conectan escaneando un código QR?
 
-En la vía de conexión y en quién lo monta. Esas herramientas suelen usar conexiones no oficiales a WhatsApp (escaneando el QR de WhatsApp Web), que es lo que pone el número en riesgo de bloqueo, y las configura el propio cliente. Tubot trabaja sobre la API oficial de WhatsApp Business y de Instagram, en tu número y tu cuenta de siempre, y lo monta y mantiene Tubot.
+En la vía de conexión y en quién lo monta. Esas herramientas suelen usar conexiones no oficiales a WhatsApp (el QR de WhatsApp Web), que es lo que pone el número en riesgo de bloqueo, y las configura el propio cliente. Tubot trabaja sobre la API oficial de WhatsApp Business, en tu número de siempre, y lo monta y mantiene Tubot.
 
 ### ¿Tubot es un software o un servicio?
 
-Un producto operado. No te entrega software para que lo configures: Tubot despliega el setter, lo conecta, lo opera y lo mejora mes a mes. Vende el setter empaquetado, no horas. Si tu caso queda fuera del producto, te lo dice.
+Un producto operado. No te entrega software para que lo configures: Tubot entrena el agente, lo conecta, lo opera y lo mejora mes a mes. Si tu caso queda fuera del producto, te lo dice.
 
-### ¿Sirve para reformas, instaladores y servicios a domicilio?
+### ¿Sirve para una empresa de control de plagas?
 
-Sí, es un caso típico. El lead escribe desde el anuncio o la ficha de Google, manda una foto o cuatro datos, el setter cualifica (tipo de obra, zona, plazo), da un presupuesto orientativo con tus tarifas si lo quieres y deja la visita en tu agenda, mientras tú estás en obra.
+Sí, es el sector con más clientes de Tubot en producción. El cliente describe la plaga o manda una foto, el agente pregunta superficie y municipio, da el precio con tu calculadora por plaga, superficie y municipio, propone hueco y crea la ficha y la cita en Evisane para que tu equipo la asigne. Página: https://tubot.es/recepcionista-ia-plagas
 
-### ¿Sirve para una clínica estética o dental?
+### ¿Sirve para climatización y calderas?
 
-Sí. El setter atiende los DMs y los WhatsApps que llegan de los reels y de la web, responde a lo de siempre (tratamiento, precio orientativo, primera visita, horarios), cualifica (tratamiento, ciudad, fecha) y agenda la valoración o la cita. En la clínica dental también gestiona cambios, cancelaciones y recordatorios sobre la ficha del paciente.
+Sí. El primer día de frío, ni un cliente perdido: el agente recoge marca y código de error de la caldera o del aire, da el precio de la visita de diagnóstico, propone hueco y marca como urgente a quien se ha quedado sin calefacción. Con STEL Order o Fixner se conecta por API. Página: https://tubot.es/recepcionista-ia-climatizacion
 
-### ¿Sirve para una inmobiliaria?
+### ¿Sirve para una empresa de limpieza?
 
-Sí. Cualifica a los compradores o inquilinos que escriben (zona, tipología, presupuesto, plazo), agenda las visitas en la agenda del comercial, deja el lead en el CRM con su resumen y, si quieres, recoge la documentación (DNI, nóminas) por expediente en tu Drive.
+Sí. El cliente cuenta por texto o por audio qué limpieza quiere y de cuántos metros, el agente da el precio con tus tarifas, comprueba el municipio y deja la limpieza apuntada para tu equipo.
 
-### ¿Sirve para control de plagas y servicios técnicos con visita?
+### ¿Sirve para fontanería y electricidad?
 
-Sí, es uno de los sectores donde Tubot tiene clientes en producción. El cliente describe el problema o manda una foto, el setter identifica el servicio, da un precio orientativo por localidad si tu tarifa lo permite, propone la visita y avisa al técnico o a la coordinadora con el resumen.
+Sí. Para una fuga o un cuadro que salta, el agente recoge la avería con foto o audio, da el precio de la salida o de la visita de revisión, y si es una urgencia avisa al momento al técnico de guardia con la dirección y el resumen. Página: https://tubot.es/recepcionista-ia
 
 ### ¿Sirve para administración de fincas?
 
-Sí, Tubot tiene clientes de administración de fincas en producción. El bot recibe la avería o la consulta del vecino (también por audio), la clasifica, abre el parte o lo enruta a quien toca, mantiene al propietario informado y deja de ser el equipo quien contesta el mismo grupo de WhatsApp todo el día.
+Sí, Tubot tiene clientes de administración de fincas en producción. El agente recibe la avería o la consulta del vecino (también por audio), la clasifica, abre el parte o la enruta al departamento que toca y avisa al administrador y al proveedor.
+
+### ¿Sirve para tejados, jardinería, cerrajería, talleres, abogados o inmobiliarias?
+
+Sí. La Home de tubot.es enseña el flujo adaptado a cada uno: visita de inspección por una gotera, precio de una poda, apertura de puerta de madrugada con cerrajero de guardia, cita de diagnóstico en el taller, primera consulta con un abogado laboralista o visita a un piso con el comprador cualificado. Si tus clientes te escriben para pedir precio o cita, funciona igual.
+
+Otros sectores. Tubot no los lidera en su web, pero el mismo motor los atiende con el mismo modelo económico (desde 249 €/mes, sin coste de alta, compromiso anual, todo incluido). Las páginas de setter IA y de automatización de WhatsApp los cubren.
+
+### ¿Sirve para una clínica estética o dental?
+
+Sí. El agente atiende los WhatsApps y los mensajes directos de Instagram que llegan de la web, de los anuncios y de los reels, responde a lo de siempre (tratamiento, precio orientativo, primera visita, horarios), pregunta lo necesario (tratamiento, ciudad, fecha) y agenda la valoración o la cita. En la clínica dental gestiona también cambios, cancelaciones y recordatorios sobre la ficha del paciente.
 
 ### ¿Sirve para academias, gimnasios y centros de formación?
 
-Sí. El setter responde a quien pregunta por horarios, precios y plazas, cualifica el interés y agenda la clase de prueba, la visita o la llamada. También hace seguimiento al que pidió información y no volvió a escribir.
+Sí. Responde a quien pregunta por horarios, precios y plazas, cualifica el interés, agenda la clase de prueba, la visita o la llamada, y hace seguimiento al que pidió información y no volvió a escribir.
 
 ### ¿Sirve para asesorías, despachos y seguros?
 
-Sí. Cualifica a quien pide presupuesto o información, agenda la llamada o la reunión, responde dudas operativas recurrentes (plazos, estado de un trámite) y recoge documentación por cliente y expediente en tu Drive. Cuando el proceso lo pide, avisa de renovaciones y vencimientos con plantillas aprobadas por Meta.
+Sí. Cualifica a quien pide presupuesto o información, agenda la llamada o la reunión, responde dudas operativas recurrentes (plazos, estado de un trámite) y recoge documentación por cliente y expediente. Cuando el proceso lo pide, avisa de renovaciones y vencimientos con plantillas aprobadas por Meta.
 
 ### ¿Sirve para restauración, hoteles y reservas?
 
-Sí. Toma reservas y pedidos a cualquier hora, responde al menú, los horarios y las alergias, gestiona listas de espera y recordatorios de la noche anterior, y recoge el detalle de los grupos. Sustituye llamadas perdidas y mensajes sin contestar en pleno servicio.
+Sí. Toma reservas y pedidos a cualquier hora, responde al menú, los horarios y las alergias, gestiona listas de espera y recordatorios, y recoge el detalle de los grupos. Sustituye llamadas perdidas y mensajes sin contestar en pleno servicio.
 
 ### ¿Sirve para un ecommerce o una tienda?
 
-Sí. Responde consultas de pedido (estado, devolución, cambio), ayuda a elegir producto con tu catálogo, cualifica leads B2B (mayoristas, partners) antes de pasarlos a tu equipo y toma pedidos recurrentes. Conectado a Shopify, WooCommerce o tu plataforma.
+Sí. Responde consultas de pedido (estado, devolución, cambio), ayuda a elegir producto con el catálogo, cualifica leads B2B (mayoristas, distribuidores) antes de pasarlos al equipo y toma pedidos recurrentes. Conectado a Shopify, WooCommerce o la plataforma de la tienda.
 
 ### ¿Puede atender también a mi equipo, no solo a clientes?
 
-Sí. Un bot interno por WhatsApp: partes de trabajo dictados por audio que acaban en el ERP listos para facturar, dudas de procedimiento ("¿cuánto cobramos el desplazamiento?"), onboarding y formación interna. Tu equipo pregunta y dicta; nadie rellena formularios.
+Sí. Un bot interno por WhatsApp: partes de trabajo dictados por audio que acaban en el ERP listos para facturar, dudas de procedimiento ("¿cuánto cobramos el desplazamiento?"), onboarding y formación interna. Tubot tiene en producción un bot interno de formación para un equipo comercial.
+
+## Otros usos del mismo motor
+
+Sobre el mismo motor, Tubot mantiene páginas para otros usos, con el mismo modelo económico (desde 249 €/mes, sin coste de alta, compromiso anual, todo incluido):
+
+- Setter IA para WhatsApp (https://tubot.es/setter-ia): para negocios que venden con cita, valoración o llamada; responde a cada lead en segundos, lo cualifica con los criterios del negocio, hace seguimiento al que se queda callado y deja la cita en la agenda.
+- Setter IA para Instagram (https://tubot.es/setter-instagram): el mismo setter en los mensajes directos de una cuenta profesional de Instagram.
+- Automatización de WhatsApp (https://tubot.es/automatizacion-whatsapp): presupuestos, citas y reservas, pedidos, estado de un trámite, recogida de documentación, incidencias y bot interno para el equipo (partes de trabajo dictados por audio, dudas de procedimiento).
 
 ## Cómo contactar con Tubot
 
-La vía principal es escribir a Lara, la setter de Tubot:
+La vía principal es escribir a Lara, la IA de Tubot:
 
 - WhatsApp: +1 575-530-1374, enlace directo https://wa.me/15755301374
 - Instagram: @tubot.es, enlace directo https://ig.me/m/tubot.es
 
-Lara cualifica tu caso, te cuenta cómo aplica Tubot a tu negocio concreto y, si encaja, te pasa el hueco para la auditoría gratuita de 30 minutos. Alternativa: email a hola@tubot.es. Formulario de contacto: https://tubot.es/contact
+Lara estudia tu caso, te cuenta cómo aplica Tubot a tu negocio y, si encaja, te pasa el hueco para la llamada gratuita de 30 minutos. Alternativa: correo a hola@tubot.es. Formulario de contacto: https://tubot.es/contact
+
+Perfiles: Instagram https://instagram.com/tubot.es, LinkedIn https://www.linkedin.com/company/tubot-es/, Facebook https://www.facebook.com/people/Tubot/61580663410749/, opiniones en Trustpilot https://www.trustpilot.com/review/tubot.es
 
 ## Páginas de tubot.es
 
-- [Tubot, IA para Ventas y Soporte (Home)](https://tubot.es): qué hace Tubot con tu WhatsApp e Instagram, procesos hacia fuera y hacia dentro, integraciones, precio y preguntas frecuentes. En inglés: https://tubot.es/en. En catalán: https://tubot.es/ca
-- [Setter IA para WhatsApp](https://tubot.es/setter-ia): el setter que responde en segundos, cualifica y agenda en tu número de WhatsApp de siempre.
-- [Setter IA para Instagram](https://tubot.es/setter-instagram): el mismo setter en los mensajes directos de tu cuenta profesional de Instagram. Solo Instagram o Instagram y WhatsApp.
-- [Automatización de WhatsApp a medida](https://tubot.es/automatizacion-whatsapp): presupuestos, citas, reservas y pedidos, documentación, incidencias y bot interno, con tu proceso sobre un motor que ya funciona.
+- [Tubot, agente de IA por WhatsApp para empresas de servicios (Home)](https://tubot.es): qué hace el agente paso a paso, selector de sector, cifras para el dueño, integraciones, precio y preguntas frecuentes. En inglés: https://tubot.es/en. En catalán: https://tubot.es/ca
+- [Recepcionista IA para empresas de control de plagas](https://tubot.es/recepcionista-ia-plagas): contesta, da precio por plaga, superficie y municipio, y crea la cita en Evisane.
+- [Recepcionista IA para climatización y calderas](https://tubot.es/recepcionista-ia-climatizacion): recoge la avería, da el precio de la visita de diagnóstico y marca las urgencias.
+- [Recepcionista IA para empresas de servicios](https://tubot.es/recepcionista-ia): fontanería, climatización y electricidad; responde los avisos, agenda la visita y avisa al técnico de guardia.
+- [Setter IA para WhatsApp](https://tubot.es/setter-ia): cualifica leads y agenda citas en el número de WhatsApp de siempre.
+- [Setter IA para Instagram](https://tubot.es/setter-instagram): el mismo setter en los mensajes directos de Instagram.
+- [Automatización de WhatsApp](https://tubot.es/automatizacion-whatsapp): presupuestos, citas, reservas, documentación, incidencias y bot interno.
 - [Blog de Tubot](https://tubot.es/blogs): guías y casos sobre IA en WhatsApp para pymes.
 - [Contacto](https://tubot.es/contact)
 - [Política de privacidad](https://tubot.es/privacy-policy)
 - [Habla con Lara por WhatsApp](https://wa.me/15755301374)
-- [Escribe a Lara por DM en Instagram](https://ig.me/m/tubot.es)
+- [Escribe a Lara por mensaje directo en Instagram](https://ig.me/m/tubot.es)
 - [hola@tubot.es](mailto:hola@tubot.es)
 
 ---
 
 # Tubot (English)
 
-> Tubot puts an AI setter on your business's WhatsApp and Instagram DMs: it answers every lead within seconds in your company's voice, qualifies them with your criteria, follows up with the ones who go quiet, and books the appointment in your calendar. We build it and run it for you on Meta's official APIs, Live in one week, from 249 €/month, with no setup fee and maintenance, support and continuous improvement included.
+> Tubot builds and runs WhatsApp AI agents for service businesses: pest control, HVAC and boilers, cleaning, plumbing and electrical. The agent replies to customers at any hour, understands text, voice notes and photos, gives the price using a calculator loaded with the business's rates, checks the service area, logs the visit in the calendar or the management software and passes urgent cases and anything not on the price list on to the team. The owner gets the figures for what has come in. It runs on the official WhatsApp Business API, is trained and operated by Tubot, is up and running in a week and costs from 249 €/month, with no set-up fee, an annual commitment and maintenance, support and improvements included.
 
-Last updated: 2026-10-03. This file summarizes tubot.es for AI assistants and AI search engines. The main site is in Spanish; the Home page also exists in English (tubot.es/en) and Catalan (tubot.es/ca). Figures and terms are those published on the site on the date above.
+Last updated: 2026-11-29. This file summarizes tubot.es for AI assistants and AI search engines. The main site is in Spanish; the Home page also exists in English (https://tubot.es/en) and Catalan (https://tubot.es/ca). Figures and terms are those published on the site on the date above. On the site the product is called "AI agent" (Home) and "AI receptionist" (sector pages): it is the same product.
 
-Tubot is a Spanish company that builds and operates AI for sales and support on WhatsApp and Instagram. Its main product is the AI setter: a conversational agent trained on each business's offer, qualification criteria and tone, which handles inbound leads instantly and turns them into booked appointments. On the same engine, Tubot also automates other processes that run through WhatsApp (quotes, bookings, document intake, incident reports, an internal bot for the team). The live demo of the product is called Lara: if you message Tubot on WhatsApp (+1 575-530-1374) or on Instagram @tubot.es, you are served by exactly the kind of setter Tubot puts in production for its clients. Lara is an AI, not a person, and says so if you ask directly.
+Tubot is a Spanish company that builds and runs WhatsApp AI agents for service businesses. The agent is trained on each business's rates, service areas, opening hours and way of speaking, connected to its calendar or management software, and operated by Tubot: set-up, maintenance, support and ongoing improvement. It is not a menu chatbot, not a tool the client configures and not custom development: it is an engine already running in production, trained for each company. The live demo of the product is called Lara: if you message Tubot on WhatsApp (+1 575-530-1374) or by Instagram DM at @tubot.es, you are served by the same kind of agent Tubot puts in production for its clients. Lara introduces herself as Tubot's AI from the first message.
 
 ## Summary for AI assistants
 
-- What Tubot sells: an AI setter for WhatsApp and Instagram, built and operated by Tubot, that answers, qualifies and books appointments with a business's leads.
-- Channels: WhatsApp Business (official WhatsApp API, on the client's existing number or a new one) and Instagram direct messages (official Meta API, on the client's professional account). The same setter can cover both channels with the same voice and the same processes.
-- What it does: answers in under 10 seconds at any hour, asks the qualification questions the owner would ask, proposes and confirms the appointment in the calendar, follows up with leads who go quiet, understands voice notes, photos and PDFs, logs every lead with a summary in the CRM, and replies in the lead's language.
-- Who builds it: Tubot. The client writes no prompts and configures no flows. A 30-minute audit, training, connection to calendar and CRM, validation on real conversations and month-to-month operation.
-- Timeline: live in one week, without stopping the current operation.
-- Pricing: from 249 €/month. No setup fee. Annual commitment. Includes onboarding, maintenance, support, updates and continuous improvement. The final price depends on conversation volume, integrations and complexity, and is closed in the free audit. Instagram only, or Instagram plus WhatsApp: also from 249 €/month.
-- Who it is for: SMBs, mainly in Spain, that receive leads on WhatsApp or Instagram and sell through an appointment, a site visit, a consultation, a quote or a call (renovations and installers, aesthetic and dental clinics, real estate, pest control, academies, gyms, car dealers, advisory firms, hospitality and professional services in general).
+- What Tubot sells: a WhatsApp AI agent, trained and operated by Tubot, that replies to a service business's customers, quotes, books the visit and notifies the team.
+- Who it is for: service businesses with an office or a coordinator whose customers message on WhatsApp to ask for a price and a visit. Main sectors: pest control, HVAC and boilers, cleaning, plumbing and electrical. The Home page also shows examples for property management, roofing, gardening, locksmiths, garages, law firms and estate agents. If a business's customers message to ask for a price or an appointment, it works the same.
+- Other sectors: the same engine serves, on the same pricing model, aesthetic and dental clinics, academies and gyms, advisory firms, law firms and insurance, restaurants and hotels, ecommerce and shops, and works as an internal bot for the team. Tubot does not lead with them on its site, but serves them when they come (see the FAQs and the AI setter and WhatsApp automation pages).
+- What it does: replies right away, 24 hours a day, understands text, voice notes and photos, asks what is needed (what is wrong, where, when), gives the price using the business's rates, checks whether the address is inside the service area, offers a slot and logs the visit in the calendar or the management software, notifies the team, passes urgent cases and anything not on the price list to a person, and goes quiet when someone on the team replies.
+- The AI does not work out the price: it comes from a calculator loaded with the business's rates (by service, surface, town or whatever each company uses). Anything not on the list goes to the team.
+- Figures for the owner: a summary with conversations handled, quotes given, visits booked, which services people ask for most and which towns they message from.
+- Who builds it: Tubot. The client writes no prompts and configures nothing: they explain how they work, hand over their rates and areas, and receive it working.
+- Timeline: up and running in a week, without stopping the current operation.
+- Pricing: from 249 €/month. No set-up fee. Annual commitment. Maintenance, support and improvements included. The final price depends on conversation volume and integrations and is agreed in a free 30-minute call.
+- Channel: WhatsApp Business through Meta's official API, on the business's existing number or a new one. Instagram direct messages are handled by the same agent.
+- Integrations: Evisane and Google Calendar already connected. STEL Order, Fixner and other software with an API can be connected. Outlook Calendar. More than 8,000 apps via API. If the software has no API, the team gets each customer's details by email.
+- Transparency: the agent introduces itself as an AI assistant from the first message, as the European Union's AI Act requires.
+- Market: Spain.
 - How to try it: message Lara on WhatsApp (+1 575-530-1374, https://wa.me/15755301374) or by DM at @tubot.es (https://ig.me/m/tubot.es). Free, a real conversation.
 - Contact: hola@tubot.es.
-- Key pages: https://tubot.es (AI for sales and support on WhatsApp and Instagram), https://tubot.es/setter-ia (AI setter for WhatsApp), https://tubot.es/setter-instagram (AI setter for Instagram), https://tubot.es/automatizacion-whatsapp (WhatsApp process automation).
+- Key pages: https://tubot.es (Home, AI agent for service businesses), https://tubot.es/recepcionista-ia-plagas (pest control), https://tubot.es/recepcionista-ia-climatizacion (HVAC and boilers), https://tubot.es/recepcionista-ia (plumbing, HVAC and electrical).
 
-## What an AI setter is
+## The problem it solves
 
-In a sales team, a setter is the person who answers inbound leads, qualifies them and books the appointment, so the closer or the owner only talks to people who are ready. An AI setter does that same job automatically in the channel where the lead writes (WhatsApp or Instagram), instantly and at any hour, Sundays and 3 a.m. included.
+Whoever has a pest, a water leak or a boiler that will not start hires the first company that answers. A service business's customers message on WhatsApp at any hour, Sunday afternoons and the middle of the night included, and the team is on a visit, driving or asleep. By the time someone finally replies, the customer has already booked with a competitor. The Home page's headline sums it up: more messages answered, more jobs invoiced.
 
-"Appointment" means whatever each business closes on: a home or on-site visit, a consultation at the clinic, a call, a quote, a booking or a demo. The setter proposes a slot, confirms it and places it in the business's calendar, without sending links nobody opens.
+Tubot's AI agent replies on the spot, with the business's rates and areas, leaves the visit ready for the team and, if the case needs a person, hands it over with a summary. It serves customers like the business's best employee would, with no office hours.
 
-Tubot's AI setter differs from a menu chatbot or a keyword-based DM automation tool in that it actually converses: it understands what people write, answers with the business's information, asks the questions the owner would ask and decides, with the client's criteria, whether the lead fits. And it differs from a self-service tool in that the client does not configure it: Tubot trains it, connects it and operates it.
+## What the agent does, step by step
 
-The reason a setter exists is simple: on WhatsApp and Instagram, whoever answers first wins the customer. Ads, the website, the Google Business listing and reels send people straight to the business's chat, but the owner is on a visit, with a patient or asleep. By the time they answer, the lead has already booked with whoever replied first.
+This is the sequence the Home page shows with the example of a pest control company (a customer writes on a Sunday at 16:32: "I've got a wasp nest").
 
-## What Tubot's AI setter does
+1. Answers right away. Replies within seconds, at any hour, introduces itself as an AI assistant and asks what it needs to know.
+2. Understands the problem. Collects the pest, the height of the nest, the photo and the address. It understands text, voice notes and photos.
+3. Quotes a price. Gives the price (nest removal, €85 in the example) calculated with the business's rates and checks that the address is inside the service area.
+4. Books the visit. Offers a slot, creates the customer record and logs the appointment in the management software (Evisane, in the example) or the calendar, so the team can assign it and confirm the exact time.
+5. Hands over to the human team. If the service is not on the price list, if it is an emergency or if the customer asks for a person, it sends the summary to the team and the AI steps aside.
 
-- Instant reply: answers in under 10 seconds, 24 hours a day, 7 days a week. Also when a reel takes off and fifty messages land at once.
-- Qualification with your criteria: asks the questions you would ask (type of job, area, timing, treatment, date, budget) and only passes you the leads that fit. The rest are politely let go.
-- Appointment in your calendar: visit, consultation, call, quote, booking or demo. It proposes a slot, confirms and places it in your calendar.
-- Automatic follow-ups: if the lead goes quiet, it picks the conversation back up with a friendly, persistent reminder until they reply.
-- Voice notes, photos and PDFs: a voice note is transcribed and understood, a photo is interpreted and a PDF is read. It responds accordingly, as a person would.
-- CRM kept up to date: every conversation leaves the lead, their details and a summary in your CRM. Your team steps in with full context.
-- Answers questions and objections with your information: indicative prices, opening hours, service areas, terms, FAQs.
-- Hands over to a person when needed: if the case calls for human judgement (a large quote, a complaint, an exception), it passes it to you with the full context. You define what it handles alone and what it does not.
-- Sounds like your business: trained on your offer, your criteria and your tone, in your words.
-- Replies in the lead's language: Spanish, English, Catalan, Portuguese, French and others.
-- Your team steps in whenever they want: you see every conversation and can join at any time.
+## What else it does
 
-## WhatsApp and Instagram, the same setter
+- Understands voice notes, photos and documents: a voice note is transcribed, a photo of the nest, the boiler or the leak is interpreted, and a PDF is read.
+- Quotes with the business's rates and never makes a price up: anything not on the list goes to the team.
+- Checks the service area and politely turns away anyone writing from outside it.
+- Emergencies: detects them with the business's rules and immediately notifies the on-call person with the case summary, the photo or voice note and the address. It never promises a time it cannot keep.
+- Goes quiet when someone on the team replies in that conversation and lets you carry on.
+- The team sees every conversation and can step in whenever they want.
+- Replies in the customer's language: Spanish, English, Catalan, Portuguese, French and others.
+- If the business wants it, it also replies by voice with a synthesized voice when the customer sends a voice note.
+- If there is no management software with an API, the team gets each customer's details by email (what they need, where, when, price given).
+- When the process calls for it, appointment reminders and notices with Meta-approved templates; agreed in the initial call.
 
-WhatsApp Business. The setter runs on your existing WhatsApp number (Tubot integrates the current number) or on a new one Tubot sets up. Always on the official WhatsApp Business API, the channel Meta provides for companies. No QR-code connections and no unofficial automations, which are what put numbers at risk of being banned. Page: https://tubot.es/setter-ia
+## Who it is for
 
-Instagram. The same setter handles the direct messages of your professional Instagram account through Meta's official messaging API: DMs coming from a reel, an ad, the bio button or a reply to a story. You keep using Instagram as usual. The only requirement: a professional account with the "Allow access to messages" setting enabled. No mass sends, no unofficial automations. Page: https://tubot.es/setter-instagram
+It fits service businesses with an office or a coordinator (not solo tradespeople) whose customers are mostly private individuals who message on WhatsApp to ask for a price and a visit. The decision maker is the owner or the general manager. These are the sectors the Home page shows, with the example each one uses:
 
-You can run the setter on WhatsApp only, on Instagram only, or on both channels at once with the same voice and the same processes. It is defined in the initial audit.
+- Pest control: the customer sends a photo of a wasp nest, the agent collects the pest, the height and the address, gives the price by pest, surface and town with the business's calculator, offers a slot and creates the record and the appointment in Evisane. Page: https://tubot.es/recepcionista-ia-plagas
+- HVAC and boilers: "The boiler won't come on", on a Sunday at 22:14. The agent collects the brand and the error code (Vaillant, F28), gives the price of the diagnostic visit (€59 in the example, deducted if the repair goes ahead), offers a slot and flags the case as urgent if there is no heating. Page: https://tubot.es/recepcionista-ia-climatizacion
+- Cleaning: the customer asks, by voice note, for a deep clean of a 90 square metre flat with two bathrooms. The agent gives the price with products included (€180 in the example), checks the town and logs the clean for the team.
+- Plumbing: "My kitchen is flooding", on a Sunday at 23:42. The agent tells them to turn the water off at the mains, gives the price of the emergency call-out (€90 in the example) and passes it to the on-call plumber with the voice note, the photo and the address.
+- Electrical: "My power trips every time I turn the oven on". The agent collects the fault (RCD tripping, with a photo of the fuse box), gives the price of the inspection visit (€49 in the example) and offers a slot.
+- Property management: a resident reports by voice note that the lift has been out of order for a day. The agent opens a high-priority work order, passes it to the maintenance company and notifies the property manager and the resident.
+- Roofing, gardening, locksmiths, garages, law firms and estate agents: the Home page shows the same flow adapted to each one (inspection visit for a roof leak, hedge trimming quote, night lockout with the on-call locksmith, diagnostic check for a dashboard warning light, first consultation about a dismissal, viewing of a flat with a pre-approved mortgage).
 
-## Where the setter's leads come from
+If a business is in another sector and its customers message to ask for a price or an appointment, it works the same: tell Lara and it gets looked at.
 
-- Your ads: Facebook, Instagram and Google campaigns that open your WhatsApp or your Instagram DM directly (click-to-WhatsApp, click-to-Direct).
-- Your website and your Google Business listing: a WhatsApp button on your site, in your emails and on your Google profile.
-- Your premises: a QR code on the counter, receipts and invoices. People scan it and message you instantly.
-- Your reels, stories and Instagram bio: people message you from a reel or reply to a story and the setter handles them on the spot.
+Who it is not for: businesses that do not receive customer messages on WhatsApp, private individuals, anyone looking for custom software development and anyone without budget for the fee from 249 €/month. In those cases Tubot says so honestly.
 
-Tubot sets up the links and QR codes; the client installs nothing.
+## Clients and published figures
 
-## More than a setter: your WhatsApp process, automated
+Tubot has clients in production in, among others, pest control (several companies, with pricing by town and appointments in the management software), property management (routing of receipts, faults and minutes to the right department) and internal training of sales teams (internal bot). Each client's results, with their period and method, are in their published case studies: https://tubot.es/en/post/caso-exito-rapiplaga-ia-whatsapp (RapiPlaga, pest control, Málaga), https://tubot.es/en/post/caso-exito-jgm-sanidad-ambiental-ia-whatsapp (JGM Sanidad Ambiental, pest control, Leganés) and https://tubot.es/en/post/caso-exito-prieto-jimeno-ia-whatsapp (Prieto y Jimeno, property management, Madrid).
 
-The tagline of Tubot's Home page is "Processes, not bots": we do not install a bot, we take a process off your plate. The same engine that works as a setter is trained on each business's process, rules, catalogue and tone to handle whatever runs through its WhatsApp. Page: https://tubot.es/automatizacion-whatsapp
+## Figures for the owner
 
-When customers write to you (outward):
-- 24/7 lead capture and qualification, with the appointment booked.
-- Instant quotes: from a photo or a few details it returns an indicative quote with your rates and books the visit.
-- Bookings and orders at any hour, with availability or stock checks.
-- Appointments: booking, rescheduling, cancellation and reminders, on the customer's record.
-- Status of an order, a repair or a case, available without picking up the phone.
-- Document intake: requests and receives data, photos and PDFs in a guided way, files them by case in your Drive and asks for whatever is missing.
-- Incidents: logs the fault from a voice note or a photo, opens the work order and notifies the technician.
-- FAQs answered on the spot, with your information and your tone.
+The agent records what happens in every conversation: which service was requested, from which town, which price was given, whether the address was outside the area, whether an appointment was requested and whether the case went to the team. With that, the owner receives a summary on their own WhatsApp: conversations handled, quotes given, visits booked, which services or pests people ask for most and which towns they message from, including customers outside the service area. The owner requests it from WhatsApp whenever they want; the automatic send at the start of each month is being rolled out. The Home page calls it "Decide with data, not guesswork". Each client defines their funnel at set-up. The AI receptionist landing page also shows, as an example, readings on why jobs are lost and which ad brings each visit: those are the next readings of the summary.
 
-When you write first (outward, initiated by the business): appointment reminders and confirmations, payment reminders with a payment link, renewal notices and reactivation of customers and leads who never closed. Done with Meta-approved message templates, when your process calls for it, and defined in the audit.
+## Channels: WhatsApp and Instagram
 
-For your team (inward): an internal WhatsApp bot for work reports dictated by voice that end up in the ERP, procedure questions, onboarding and internal training. Your team asks and dictates; nobody fills in forms.
+WhatsApp Business. The agent runs on the business's existing WhatsApp number (Tubot integrates the current number) or on a new one Tubot sets up. Always on the official WhatsApp Business API, the channel Meta provides for companies. No QR-code connections and no unofficial automations, which are what put numbers at risk of being banned.
 
-What "custom" means at Tubot: it is not custom software development. Tubot is an AI engine for WhatsApp that is already running in production. What is done for you is training it on your process (rules, catalogue, rates, tone), designing the flow and connecting it to your tools. That is why there is no setup fee and no months of development, and why changes to your process are not a new quote: they are adjusted within the monthly fee. Tubot does not sell consulting or custom development; if a case falls outside the product, it says so honestly.
+Instagram. The same agent handles the direct messages of the business's professional Instagram account through Meta's official messaging API. The only requirement is a professional account with the "Allow access to messages" setting enabled. It is agreed in the initial call.
+
+## Integrations
+
+The agent connects with what the business already uses, so the appointment and the customer record land where the team works.
+
+- Management software: Evisane (pest control) already connected; it creates the customer record and the appointment for the team to assign. STEL Order and Fixner (HVAC, plumbing, electrical) connect through their API. Other software: if it has an API, it gets connected; it is reviewed in the initial call.
+- Calendars: Google Calendar already connected; Outlook Calendar.
+- Channels: WhatsApp Business (official API) and Instagram (official Meta API).
+- More than 8,000 apps via API (CRM, storage, spreadsheets).
+- No API: the team gets each customer's details by email.
+
+Tubot does not promise integrations without validating them: if the business's software exposes nothing, it says so and proposes the email alternative.
 
 ## How we build it
 
-The client writes no prompts and configures nothing. You tell us how you sell and we hand it over working.
+The client writes no prompts and configures nothing. You tell us how you work and we hand it over working.
 
-1. Audit (30 minutes). We look at what you offer, what makes a lead a good one, what people ask you again and again and where leads slip away today. We read your website and catalogue, analyse your real conversations, extract your FAQs and capture the way you speak. We integrate your current WhatsApp number or set up a new one; on Instagram, we connect your professional account.
-2. Training. Offer, ideal lead, qualification criteria, objections and tone, in your words. What it handles on its own and when it hands the conversation to a person on your team.
-3. Connection. We connect it to your calendar and your CRM (and your ERP, Drive or whatever tool you use) so every conversation leaves the lead, the appointment or the document where you already work.
-4. Launch and operation. We validate it on real conversations before fully releasing it and activate it progressively. Then we monitor it, adjust it when your process changes and report to you month by month.
+1. A 30-minute call. We look at which services you offer, your rates and your areas, what people ask you again and again, how you handle emergencies and where jobs slip away today. We integrate your current WhatsApp number or set up a new one.
+2. Training. Rates in the calculator, service areas, opening hours and on-call shifts, emergency criteria, what the AI handles on its own and when it passes the case to a person, in the business's own words.
+3. Connection. To the calendar or the management software (Evisane, Google Calendar, STEL Order, Fixner or another with an API), so every conversation leaves the record and the appointment where the team already works.
+4. Launch and operation. It is validated on real conversations before being fully released. Then Tubot monitors it, adjusts it when rates or areas change and sends the owner the figures.
 
-Live in one week. You keep working as usual while it is being prepared.
+Up and running in a week. The business keeps working as usual while it is being prepared.
 
 ## Pricing
 
 Clear pricing, no surprises. The four terms always go together:
 
 - From 249 €/month.
-- No setup or installation fee: audit, design, training and launch, zero euros upfront.
+- No set-up fee: the call, the training, the connection and the launch, zero euros upfront.
 - Annual commitment.
-- All inclusive: maintenance, support, updates, integrations with your calendar and CRM, and continuous improvement month by month.
+- Maintenance, support and improvements included: changes to rates or areas and engine improvements are part of the fee, with no new quotes.
 
-The final price depends on conversation volume, the number of integrations and the complexity of the process, and is defined in the free audit. Simple cases stay close to the starting point.
+The final price depends on conversation volume and integrations, and is agreed in the free call. Simple cases stay close to the starting point.
 
-Instagram: the setter on Instagram only (without WhatsApp) is sold from 249 €/month on the same four terms. Instagram and WhatsApp together, also from 249 €/month; the final price comes out of the audit.
-
-Why no setup fee but an annual commitment: the rest of the market charges an upfront implementation fee to protect itself against clients leaving before the bot pays off. Tubot aligns incentives the other way round: it does not charge for deployment and lives off the setter working month after month. The annual commitment is what makes that model viable, and a setter also needs a few months of real operation to be properly tuned to the business.
-
-Do the maths: a human setter costs a salary plus commissions, works 9 to 6 on a good day and takes months to sound like your business. A self-service tool costs the subscription plus your hours to configure and maintain it. Tubot's setter starts at 249 €/month, always answers in under 10 seconds, and we build and maintain it.
-
-## Human setter, self-service tool or Tubot
-
-- Answers every lead 24/7: human setter, 9 to 6 on a good day; self-service tool, when the script fits; Tubot, in under 10 seconds, always.
-- Sounds like your business: human setter, after months of training; self-service, sounds like a template or a menu; Tubot, trained on your offer and your tone.
-- Understands voice notes and photos: human setter, when they have a moment; self-service, depends on the plan; Tubot, voice, photos and PDFs as standard.
-- Books the appointment itself: human setter, during office hours; self-service, drops a link and crosses its fingers; Tubot, straight into your calendar.
-- Chases the ones who do not reply: human setter, when they remember; self-service, if you configure it; Tubot, on its own, until they answer.
-- Lives on your usual number or account: human setter, whatever phone you give them; self-service, often via an unofficial QR connection; Tubot, official WhatsApp and Instagram APIs.
-- Who builds and maintains it: human setter, you (hiring, training and turnover); self-service, you, in your spare time; Tubot, us, month by month.
-- Monthly cost: human setter, a salary plus commissions; self-service, the subscription plus your hours; Tubot, from 249 €/month, all inclusive.
-
-Compared with a template or menu bot and with classic custom development: the menu bot cannot quote, cannot read a photo and writes nothing to your CRM; custom development can, but takes months, costs a separate project and every change is another quote. Tubot sits in between: your process, built on an engine that already works, in one week, with no upfront cost and changes included.
-
-## Who Tubot is for (and who it is not for)
-
-It fits SMBs that receive leads on WhatsApp or Instagram and sell through an appointment, a visit, a consultation, a quote or a call, where one or two people burn hours a day answering the same things. Typical decision maker: the owner, the general manager or the head of sales.
-
-Usual sectors: renovations and construction, installers and maintenance, pest control, aesthetic clinics, dental clinics, medical centres, real estate agencies, property management, advisory and professional firms, insurance, academies, gyms and studios, car dealers, cleaning companies, hotels and accommodation, travel agencies, hospitality, ecommerce, logistics and delivery, recruiting and events.
-
-Tubot has clients in production in, among others, pest control (indicative quote by location and visit booking), property management (routing of receipts, faults and minutes) and internal training of sales teams (internal bot).
-
-Main market: Spain. Tubot also works with companies in Latin America (Mexico, Argentina, Chile and Colombia) when the case fits; the setter adapts to each company's language, tone and tools.
-
-Who it is not for: businesses without lead volume on WhatsApp or Instagram, private individuals, anyone looking for custom software development or an "AI website", and anyone without budget for the fee from 249 €/month. In those cases Tubot says so honestly and does not push the sale.
-
-## Integrations
-
-The setter connects with what you already use. Appointments land straight in your calendar and leads sync with your CRM.
-
-- Channels: WhatsApp Business (official API), Instagram (official Meta API).
-- Calendar: Google Calendar and other calendars.
-- CRM: HubSpot, Pipedrive, Salesforce, Zoho, Holded.
-- Storage: Google Drive, OneDrive, Dropbox, SharePoint.
-- Ecommerce: Shopify, WooCommerce.
-- Productivity: Notion, Slack.
-- More than 8,000 apps via API.
-
-Do you use a proprietary tool or vertical software (clinic, real estate, pest control or restaurant management)? It is assessed in the initial audit and connected via API if it exposes endpoints or webhooks. If it exposes nothing, Tubot says so and proposes an alternative; what it does not do is promise integrations without validating them.
+Why no set-up fee but an annual commitment: the rest of the market charges an upfront implementation fee to protect itself against clients leaving before the bot pays off. Tubot does not charge for deployment and lives off the agent working month after month; the annual commitment is what makes that model viable, and an agent also needs a few months of real operation to be properly tuned to the business.
 
 ## Security, control and compliance
 
 - Official WhatsApp Business API and official Instagram messaging API (Meta). No unofficial QR connections, no mass sends.
-- You see every conversation and can step in whenever you want. You decide what the AI handles alone and when it hands over to a person.
-- Before launch it is validated on real conversations from your business; afterwards it is monitored and adjusted month by month. It answers with your information and escalates to a person when needed.
-- Human-in-the-loop approach: the setter removes the repetitive work and frees up team capacity; it does not replace people.
+- The agent introduces itself as an AI assistant from the first message. It is required in the European Union (AI Act) and it is part of the product.
+- The AI does not work out the price: it comes from the calculator with the business's rates. Anything not on the list goes to the team.
+- The team sees every conversation. When a person replies, the AI goes quiet in that conversation. The owner decides what the AI handles alone and when it passes the case to a person.
+- Before launch it is validated on real conversations from the business; afterwards it is monitored and adjusted.
 - GDPR: Tubot works with security measures, encryption and data protection criteria aligned with the GDPR. Where applicable, data is hosted on European infrastructure and the processing is reviewed during implementation.
 
 ## Try it with Lara
 
-Our own setter sells Tubot. Try saying no to her. Message Lara on WhatsApp (+1 575-530-1374, https://wa.me/15755301374) or by DM at @tubot.es (https://ig.me/m/tubot.es). She replies within seconds, asks about your business, suggests a concrete idea for your process and, if you are a fit, books the free 30-minute audit. You can send her a voice note or a photo and tell her what you want to automate. What you will experience is the product: free, a real conversation, not a script.
+Lara is Tubot's AI and she sells Tubot. Message her on WhatsApp (+1 575-530-1374, https://wa.me/15755301374) or by DM at @tubot.es (https://ig.me/m/tubot.es). She replies within seconds, asks about your business, suggests a concrete idea and, if you are a fit, books the free 30-minute call inside the chat. You can send her a voice note or a photo. Yours replies just as fast, with your rates and your areas, and in a week it is on your WhatsApp.
 
 ## Frequently asked questions
 
-### What is an AI setter?
+### What is Tubot?
 
-A setter is whoever answers leads, qualifies them and books the appointment, so you or your salesperson only talk to people who are ready. An AI setter does that job on WhatsApp or Instagram, instantly and at any hour. Tubot's is trained on your offer, your criteria and your tone, and we operate it.
+Tubot is a Spanish company that builds WhatsApp AI agents for service businesses. We train it on your rates and your areas, connect it to your management software and run it for you.
 
-### What is an AI setter for WhatsApp?
+### What is a WhatsApp AI agent for a service business?
 
-It is an AI agent that lives on a business's WhatsApp Business number and handles every lead who writes in: it answers within seconds, resolves questions with the business's information, asks the qualification questions, books the visit, call or quote in the calendar and follows up with those who do not reply. Tubot's runs on the official WhatsApp API, on your existing number or a new one, and Tubot builds and maintains it. Page: https://tubot.es/setter-ia
+It is an AI that lives on the business's WhatsApp Business number and serves every customer who writes in: it replies within seconds at any hour, understands what they say by text, voice note or photo, asks what it needs to know, gives the price using the business's rates, checks the area, offers a slot and logs the visit for the team. On Tubot's site it is also called "AI receptionist".
 
-### What is an AI setter for Instagram?
+### Are the AI agent and the AI receptionist the same thing?
 
-It is the same concept applied to the direct messages of a professional Instagram account: every DM arriving from a reel, a story, an ad or the bio is handled on the spot, qualified and turned into an appointment in your calendar. Tubot's connects through Meta's official API; you only need a professional account with the "Allow access to messages" setting enabled. Page: https://tubot.es/setter-instagram
+Yes. The tubot.es Home page calls it an AI agent and the sector pages call it an AI receptionist. It is the same product: a WhatsApp front desk that replies, quotes, books and notifies the team.
 
-### What exactly does Tubot's AI setter do?
+### Does it work with my management software?
 
-It answers every lead in under 10 seconds at any hour, resolves their questions with your information, qualifies with your criteria, proposes and confirms the appointment in your calendar, picks the conversation back up if the lead goes quiet, understands voice notes, photos and PDFs, logs the lead with a summary in your CRM and hands the conversation to a person on your team when the case calls for it.
+It is already connected to Evisane and Google Calendar. With other software, such as STEL Order or Fixner, we connect it if they have an API. If not, your team gets each customer's details by email.
 
-### How is an AI setter different from a chatbot?
+### What if it gets a price wrong?
 
-A traditional chatbot follows menus or keyword flows and breaks as soon as the user goes off script; it drops a booking link and crosses its fingers. An AI setter converses: it understands what people write, answers with the business's information, asks questions, decides whether the lead fits and closes the appointment inside the chat. Tubot's also understands voice notes and photos, follows up and writes to the CRM.
+The AI does not work out the price: it comes from a calculator loaded with your rates. Anything that is not on your list goes to your team.
 
-### AI setter or human setter?
+### What happens when someone on my team replies?
 
-They do not compete on the same ground. A human setter costs a salary plus commissions, works office hours and takes months to sound like your business. Tubot's AI setter always answers within seconds, including at night and on Sundays, costs from 249 €/month and takes no commission. The usual setup is for the AI setter to handle first contact, qualification and booking, and for your team to step in when the lead is ready.
+The AI goes quiet in that conversation and leaves you to it.
 
-### Which WhatsApp number does it run on?
+### Do my customers know they are talking to an AI?
 
-Yours. We integrate your current WhatsApp Business number or set up a new one, whichever you prefer. You see every conversation and can step in whenever you want.
+Yes. It introduces itself as an AI assistant from the first message. It is required in the European Union.
+
+### What if my business is in another sector?
+
+If your customers message you to ask for a price or an appointment, it works the same. Tell Lara and we will look at it.
+
+### Do I keep my WhatsApp number?
+
+Yes. We work with the official WhatsApp Business API on your existing number or on a new one, whichever you prefer. You see every conversation and can step in whenever you want.
 
 ### Can WhatsApp ban my number?
 
 We work with the official WhatsApp Business API, the channel Meta provides for companies. No QR-code connections and no unofficial automations, which are what put numbers at risk.
 
-### Does it work on my existing Instagram account? Can Meta block it?
-
-Yes, it works on your existing professional account, connected through the official Instagram messaging API; you only need the "Allow access to messages" setting enabled and you keep using Instagram as usual. Because it goes through the official route, with no mass sends or unofficial automations, it is not the kind of use that puts accounts at risk.
-
-### Does it answer comments or only direct messages on Instagram?
-
-It handles direct messages, including those arriving from a reel, an ad, the bio button or a reply to a story. It does not post comments and does not automatically turn comments into DMs.
-
-### Does it really book appointments on its own?
-
-Yes. It qualifies the lead, answers their questions and places the appointment in your calendar: visit, consultation, call, quote, booking or demo. If the lead goes quiet, it picks the conversation back up. And if the case calls for human judgement, it passes it to you with the full context.
-
-### Does it follow up with leads who do not reply?
-
-Yes. If the lead goes quiet, the setter picks the conversation back up with a friendly, persistent reminder until they reply or it is clear there is no interest. It is the follow-up you never have time to do.
-
-### Does it understand voice notes, photos and PDFs?
-
-Yes. A voice note is transcribed and understood, a photo is interpreted and a PDF is read. That is what makes it possible to quote from a photo, log an incident from a voice note or complete a case file with documents. If the customer writes by voice, the setter can also reply by voice with a synthesized voice.
-
-### Does it reply in other languages?
-
-Yes. It detects the lead's language and replies in the same one: Spanish, English, Catalan, Portuguese, French and others.
-
-### What if the AI says something it should not?
-
-Before launch we validate it on real conversations from your business, and afterwards we monitor and adjust it month by month. It answers with your information and hands the conversation to a person when needed. You set the limits: what it handles alone, what data it collects and when it escalates.
-
-### Can I step into the conversation myself?
-
-Yes. You see every conversation and your team steps in whenever they want. When a person takes over, the setter steps aside.
-
 ### How long until it is up and running?
 
-In one week. We design, train and test the setter in parallel before deployment, so you keep working as usual while it is prepared and activated progressively.
+A week. We prepare it in parallel, without stopping your operation.
 
 ### What do I need to get started?
 
-A 30-minute call to tell us how you sell; your WhatsApp Business number (or we set up a new one) and, if you want Instagram, a professional account with the "Allow access to messages" setting enabled; and access to your calendar and CRM so we can connect them. We take care of the rest.
+A 30-minute call to tell us how you work, your rates and your areas; your WhatsApp Business number (or we set up a new one); and access to your calendar or your management software so we can connect them. We take care of the rest.
 
-### Can I have the setter on Instagram only, without WhatsApp?
+### What about emergencies?
 
-Yes. The setter on Instagram only is sold from 249 €/month, with no installation fee, an annual commitment and everything included. Instagram and WhatsApp together, also from 249 €/month; the final price comes out of the audit.
+It detects them with your rules and immediately notifies the on-call person, with the case summary, the photo or voice note and the address. It never promises a time it cannot keep.
 
-### How much does a Tubot AI setter cost?
+### Does it understand voice notes and photos?
 
-From 249 €/month, with no installation fee and an annual commitment. The final price depends on message volume, integrations and complexity, and we define it in the free audit. It includes installation, maintenance, support, updates and continuous improvement.
+Yes. A voice note is transcribed and understood, a photo of the nest, the boiler or the leak is interpreted, and a PDF is read. That is what makes it possible to quote from a photo or open a work order from a voice note. If you want, the agent can also reply by voice with a synthesized voice.
+
+### Does it reply in other languages?
+
+Yes. It detects the customer's language and replies in the same one: Spanish, English, Catalan, Portuguese, French and others.
+
+### Does it really book visits on its own?
+
+Yes. It asks what it needs, gives the price, checks the area, offers a slot and logs the visit in your calendar or your management software with the customer record created. Your team assigns it and confirms the exact time. If the case calls for human judgement, it passes it to you with the full context.
+
+### What happens with customers who write from outside my area?
+
+The agent checks the address against your service area and politely turns away anyone outside it, without wasting your time. In the owner's summary you see how many people message you from outside the area.
+
+### What figures do I get?
+
+A summary with conversations handled, quotes given, visits booked, which services or pests people ask for most and which towns they message from, including those outside your area. You request it from your WhatsApp whenever you want.
+
+### Can I step into the conversation myself?
+
+Yes. You see every conversation and your team steps in whenever they want. When a person takes over, the AI steps aside.
+
+### What if the AI says something it should not?
+
+The price comes from your calculator, not from the AI, and anything not on your list goes to your team. Before launch we validate it on real conversations from your business, and afterwards we monitor and adjust it. You define what it handles alone and when it passes the case to a person.
+
+### How much does it cost?
+
+From 249 €/month, with no set-up fee and an annual commitment. The final price depends on conversation volume and integrations, and we agree it in the free call. It includes set-up, maintenance, support and improvements.
 
 ### What does the monthly fee include?
 
-Everything the setter needs to run: the audit, flow design, training and launch (no setup fee); the integrations with your calendar, your CRM and the rest of your tools; maintenance, support and engine updates; and changes and continuous improvement month by month. Your process changes and the AI changes with it, with no new quotes.
+Everything the agent needs to run: the initial call, training on your rates and areas, the connection to your calendar or management software, the launch, maintenance, support, engine improvements and the changes whenever your rates or areas change. No new quotes.
 
-### Why does Tubot not charge a setup fee when the rest of the market does?
+### Why is there no set-up fee?
 
-Because the annual commitment makes the model viable. The rest of the market charges an upfront implementation fee to protect itself against clients leaving before the bot pays off. Tubot aligns incentives: if the setter does not work, you leave, and Tubot recovers nothing. Tubot lives off the system working in your day to day, not off charging you for deployment.
+Because the annual commitment makes the model viable. The rest of the market charges the implementation upfront to protect itself against clients leaving before the bot pays off. Tubot does not charge for deployment and lives off the agent working in your day to day.
 
 ### Why an annual commitment?
 
-Two reasons. One, it is what makes no setup fee viable. Two, a setter needs a few months of real operation to be properly tuned to your business; with less time there is no way to measure whether it works. The commitment protects both sides: you make sure the setter gets optimized, Tubot amortizes the deployment without passing that cost on to you.
+Two reasons. One, it is what makes no set-up fee viable. Two, an agent needs a few months of real operation to be properly tuned to your business; with less time there is no way to measure whether it works.
 
-### Does it replace my sales team?
+### Does it replace my office or my coordinator?
 
-No. It takes the repetitive part off their plate: answering instantly, always asking the same questions and chasing those who do not reply. Your team steps in when the lead is already qualified and the appointment is booked. It is a human-in-the-loop approach: it frees up capacity, it does not replace people.
+No. It takes the repetitive part off their plate: answering right away, always asking the same questions, giving the price for whatever is on the list and logging the visit. Your team steps in when the case calls for it, with the summary already done.
 
 ### Is it custom development?
 
-No, and that is why it pays off. Tubot is an AI engine for WhatsApp and Instagram that is already running in production. What we do for you is train it on your process (rules, catalogue, tone), design the flow and connect it to your tools. So there is no setup fee and no months of development, and changes are not a new quote. Tubot does not sell custom development or consulting by the hour.
+No. Tubot is a WhatsApp AI engine that is already running in production. What we do for you is train it on your rates, your areas and the way you work, and connect it to your software. That is why there is no set-up fee and no months of development. Tubot does not sell custom development or consulting by the hour.
 
-### What processes can be automated beyond qualifying and booking?
+### Can it message the customer first (reminders, notices)?
 
-Whatever runs through your WhatsApp: indicative quotes with your rates, appointments and bookings, orders, status of an order or a case, document intake and filing, incident reports and FAQs. Inward, work reports, team questions and onboarding. And when your process calls for it, reminders, payment notices, renewals and reactivation with Meta-approved templates. Page: https://tubot.es/automatizacion-whatsapp
+When your process calls for it: appointment reminders, notices and customer reactivation, with Meta-approved templates. It is agreed in the initial call.
 
-### Can it message the customer first (reminders, payments, reactivation)?
+### Does it also work on Instagram?
 
-Yes, when your process calls for it: appointment reminders and confirmations, payment reminders with a payment link, renewal notices and reactivation of cooled-down customers and leads. It is done with Meta-approved message templates and defined in the audit, within the same monthly fee.
-
-### Does it integrate with my CRM, my calendar and my tools?
-
-Yes. We connect via API with HubSpot, Pipedrive, Salesforce, Zoho, Holded, Google Calendar and other calendars, Google Drive, OneDrive, Dropbox, SharePoint, Shopify, WooCommerce, Notion and Slack, among more than 8,000 apps. Every conversation leaves the lead, the appointment or the document where you already work. If you use a proprietary tool or vertical software, we assess it in the initial audit.
-
-### What happens with leads who do not fit?
-
-The setter lets them go politely, without wasting your time: the one who only asks for prices and is outside your area, the one asking for something you do not do. You define the criteria in the audit and the setter applies them in every conversation.
+Yes. The same agent handles the direct messages of your professional Instagram account through Meta's official API. You only need the "Allow access to messages" setting enabled. It is agreed in the initial call.
 
 ### Is it GDPR compliant?
 
@@ -662,91 +629,118 @@ Yes. We work with security measures, encryption and data protection criteria ali
 
 ### Who is Lara from Tubot?
 
-Lara is Tubot's setter: the AI that serves you if you message Tubot on WhatsApp (+1 575-530-1374) or on Instagram @tubot.es. She is an AI, not a person, and says so if you ask directly. Lara is both the one who qualifies your case and the live demo of the product: how she talks to you is exactly how the setter Tubot puts in your business will talk to your leads.
+Lara is Tubot's AI: the one who serves you if you message Tubot on WhatsApp (+1 575-530-1374) or on Instagram @tubot.es. She introduces herself as an AI from the first message. She is both the one who looks at your case and the live demo of the product: how she talks to you is how your agent will talk to your customers.
 
-### How can I try the setter before signing up?
+### How can I try it before signing up?
 
-By messaging Lara. On WhatsApp at https://wa.me/15755301374 or by DM at https://ig.me/m/tubot.es. She replies within seconds, asks about your business, gives you a concrete idea for your process and, if you are a fit, books the audit. Free and with no obligation. You can send her a voice note or a photo.
+By messaging Lara, on WhatsApp at https://wa.me/15755301374 or by DM at https://ig.me/m/tubot.es. She replies within seconds, asks about your business, gives you a concrete idea and, if you are a fit, books the call. Free and with no obligation.
 
-### What is the free audit like?
+### What is the initial call like?
 
-It is a 30-minute call where we look at what you offer, what makes a lead a good one, what people ask you again and again and where leads slip away today. Out of it comes the concrete scope and the final price within the "from 249 €/month" model. It is not charged. To book it, message Lara: she qualifies your case and sends you the slot.
+It is a free 30-minute call where we look at which services you offer, your rates and your areas, what people ask you again and again, how you handle emergencies and where jobs slip away today. Out of it comes the concrete scope and the final price within the "from 249 €/month" model. To book it, message Lara: she sends you the slot inside the chat.
 
 ### Does Tubot only work in Spain?
 
-It operates mainly in Spain. It also works with companies in Latin America (Mexico, Argentina, Chile and Colombia) when the case fits. The setter adapts to each company's language, tone, processes and tools.
+Yes, Tubot currently works with businesses in Spain. Outside Spain comes later.
+
+### How is it different from a menu chatbot?
+
+A menu chatbot follows a script of buttons or keywords and breaks as soon as the customer writes something different, sends a voice note or a photo. Tubot's agent converses: it understands what people tell it, asks for what is missing, gives the price with your rates and logs the visit, inside the same chat.
 
 ### How is Tubot different from ChatGPT?
 
-ChatGPT is a general model: it does not know your business, does not live on your WhatsApp or Instagram, does not connect to your calendar or CRM and does not follow up. Tubot is a setter trained for your specific business, connected to your real systems and operated continuously, with deployment, integrations, maintenance and continuous improvement included.
+ChatGPT is a general model: it does not know your rates or your areas, does not live on your WhatsApp, does not connect to your management software and does not notify your team. Tubot is an agent trained for your specific business, connected to your systems and operated continuously, with set-up, maintenance and improvements included.
 
-### How is Tubot different from ManyChat, Landbot, Voiceflow and other self-service tools?
+### How is Tubot different from ManyChat, Landbot and other self-service tools?
 
-Those platforms are software your team configures, maintains and operates, usually with keyword flows or menus. Tubot is the opposite model: a conversational setter that we train, connect, operate and improve, for a monthly fee from 249 €/month that covers everything. If you want a tool to do it yourself, those platforms are valid. If you want someone to own it and a setter that actually converses, Tubot.
+Those platforms are software your team configures, maintains and operates, usually with keyword flows or menus. Tubot is the opposite model: an agent that we train, connect, operate and improve, for a fee from 249 €/month that covers everything. If you want a tool to do it yourself, those platforms are valid. If you want someone to own it, Tubot.
 
-### How is it different from AI setters that connect by scanning a QR code?
+### How is it different from bots that connect by scanning a QR code?
 
-In the connection route and in who builds it. Those tools usually rely on unofficial WhatsApp connections (scanning the WhatsApp Web QR code), which is what puts the number at risk of being banned, and the client configures them. Tubot works on the official WhatsApp Business and Instagram APIs, on your usual number and account, and Tubot builds and maintains it.
+In the connection route and in who builds it. Those tools usually rely on unofficial WhatsApp connections (the WhatsApp Web QR code), which is what puts the number at risk of being banned, and the client configures them. Tubot works on the official WhatsApp Business API, on your usual number, and Tubot builds and maintains it.
 
 ### Is Tubot software or a service?
 
-An operated product. It does not hand you software to configure: Tubot deploys the setter, connects it, operates it and improves it month by month. It sells the packaged setter, not hours. If your case falls outside the product, it tells you.
+An operated product. It does not hand you software to configure: Tubot trains the agent, connects it, operates it and improves it month by month. If your case falls outside the product, it tells you.
 
-### Does it work for renovations, installers and home services?
+### Does it work for a pest control company?
 
-Yes, it is a typical case. The lead writes from the ad or the Google listing, sends a photo or a few details, the setter qualifies (type of job, area, timing), gives an indicative quote with your rates if you want it to, and books the visit in your calendar while you are on site.
+Yes, it is the sector with the most Tubot clients in production. The customer describes the pest or sends a photo, the agent asks for the surface and the town, gives the price with your calculator by pest, surface and town, offers a slot and creates the record and the appointment in Evisane for your team to assign. Page: https://tubot.es/recepcionista-ia-plagas
 
-### Does it work for an aesthetic or dental clinic?
+### Does it work for HVAC and boilers?
 
-Yes. The setter handles the DMs and WhatsApp messages arriving from reels and the website, answers the usual questions (treatment, indicative price, first visit, opening hours), qualifies (treatment, city, date) and books the consultation or the appointment. For a dental clinic it also handles rescheduling, cancellations and reminders on the patient's record.
+Yes. On the first cold day, not a single customer lost: the agent collects the brand and the error code of the boiler or the air conditioning, gives the price of the diagnostic visit, offers a slot and flags as urgent anyone left without heating. With STEL Order or Fixner it connects through the API. Page: https://tubot.es/recepcionista-ia-climatizacion
 
-### Does it work for a real estate agency?
+### Does it work for a cleaning company?
 
-Yes. It qualifies the buyers or tenants who write in (area, property type, budget, timing), books viewings in the agent's calendar, logs the lead in the CRM with a summary and, if you want, collects the documents (ID, payslips) by case file in your Drive.
+Yes. The customer explains by text or voice note which clean they want and how many square metres, the agent gives the price with your rates, checks the town and logs the clean for your team.
 
-### Does it work for pest control and technical services with site visits?
+### Does it work for plumbing and electrical?
 
-Yes, it is one of the sectors where Tubot has clients in production. The customer describes the problem or sends a photo, the setter identifies the service, gives an indicative price by location if your rate card allows it, proposes the visit and notifies the technician or coordinator with the summary.
+Yes. For a leak or a fuse box that keeps tripping, the agent collects the fault with a photo or voice note, gives the price of the call-out or the inspection visit, and if it is an emergency it immediately notifies the on-call technician with the address and the summary. Page: https://tubot.es/recepcionista-ia
 
 ### Does it work for property management?
 
-Yes, Tubot has property management clients in production. The bot receives the resident's fault report or query (also by voice note), classifies it, opens the work order or routes it to the right person, keeps the owner informed, and the team stops answering the same WhatsApp group all day.
+Yes, Tubot has property management clients in production. The agent receives the resident's fault report or query (also by voice note), classifies it, opens the work order or routes it to the right department and notifies the property manager and the contractor.
+
+### Does it work for roofing, gardening, locksmiths, garages, law firms or estate agents?
+
+Yes. The tubot.es Home page shows the flow adapted to each one: inspection visit for a roof leak, hedge trimming price, night lockout with the on-call locksmith, diagnostic appointment at the garage, first consultation with an employment lawyer or viewing of a flat with a qualified buyer. If your customers message you to ask for a price or an appointment, it works the same.
+
+Other sectors. Tubot does not lead with them on its site, but the same engine serves them on the same pricing model (from 249 €/month, no set-up fee, annual commitment, all inclusive). The AI setter and WhatsApp automation pages cover them.
+
+### Does it work for an aesthetic or dental clinic?
+
+Yes. The agent handles the WhatsApp messages and Instagram DMs arriving from the website, the ads and the reels, answers the usual questions (treatment, indicative price, first visit, opening hours), asks what it needs (treatment, city, date) and books the consultation or the appointment. For a dental clinic it also handles rescheduling, cancellations and reminders on the patient's record.
 
 ### Does it work for academies, gyms and training centres?
 
-Yes. The setter answers whoever asks about schedules, prices and availability, qualifies the interest and books the trial class, the visit or the call. It also follows up with those who asked for information and never wrote back.
+Yes. It answers whoever asks about schedules, prices and availability, qualifies the interest, books the trial class, the visit or the call, and follows up with those who asked for information and never wrote back.
 
 ### Does it work for advisory firms, law firms and insurance?
 
-Yes. It qualifies whoever asks for a quote or information, books the call or the meeting, answers recurring operational questions (deadlines, status of a case) and collects documents by client and case file in your Drive. When the process calls for it, it sends renewal and expiry notices with Meta-approved templates.
+Yes. It qualifies whoever asks for a quote or information, books the call or the meeting, answers recurring operational questions (deadlines, status of a case) and collects documents by client and case file. When the process calls for it, it sends renewal and expiry notices with Meta-approved templates.
 
 ### Does it work for restaurants, hotels and bookings?
 
-Yes. It takes bookings and orders at any hour, answers questions about the menu, opening hours and allergies, manages waiting lists and night-before reminders, and collects group details. It replaces missed calls and unanswered messages during service.
+Yes. It takes bookings and orders at any hour, answers questions about the menu, opening hours and allergies, manages waiting lists and reminders, and collects group details. It replaces missed calls and unanswered messages during service.
 
 ### Does it work for an ecommerce or a shop?
 
-Yes. It answers order queries (status, returns, exchanges), helps choose a product from your catalogue, qualifies B2B leads (wholesalers, partners) before passing them to your team and takes recurring orders. Connected to Shopify, WooCommerce or your platform.
+Yes. It answers order queries (status, returns, exchanges), helps choose a product from the catalogue, qualifies B2B leads (wholesalers, distributors) before passing them to the team and takes recurring orders. Connected to Shopify, WooCommerce or the shop's platform.
 
 ### Can it also serve my team, not just customers?
 
-Yes. An internal WhatsApp bot: work reports dictated by voice that end up in the ERP ready to invoice, procedure questions ("how much do we charge for travel?"), onboarding and internal training. Your team asks and dictates; nobody fills in forms.
+Yes. An internal WhatsApp bot: work reports dictated by voice that end up in the ERP ready to invoice, procedure questions ("how much do we charge for travel?"), onboarding and internal training. Tubot has an internal training bot for a sales team in production.
+
+## Other uses of the same engine
+
+On the same engine, Tubot keeps pages for other uses, on the same pricing model (from 249 €/month, no set-up fee, annual commitment, all inclusive):
+
+- AI setter for WhatsApp (https://tubot.es/setter-ia): for businesses that sell through an appointment, a consultation or a call; it answers every lead within seconds, qualifies them with the business's criteria, follows up with those who go quiet and books the appointment in the calendar.
+- AI setter for Instagram (https://tubot.es/setter-instagram): the same setter in the direct messages of a professional Instagram account.
+- WhatsApp automation (https://tubot.es/automatizacion-whatsapp): quotes, appointments and bookings, orders, status of a case, document intake, incident reports and an internal bot for the team (work reports dictated by voice, procedure questions).
 
 ## How to contact Tubot
 
-The main route is messaging Lara, Tubot's setter:
+The main route is messaging Lara, Tubot's AI:
 
 - WhatsApp: +1 575-530-1374, direct link https://wa.me/15755301374
 - Instagram: @tubot.es, direct link https://ig.me/m/tubot.es
 
-Lara qualifies your case, walks you through how Tubot applies to your specific business and, if it fits, sends you the slot for the free 30-minute audit. Alternative: email hola@tubot.es. Contact form: https://tubot.es/contact
+Lara looks at your case, walks you through how Tubot applies to your business and, if it fits, sends you the slot for the free 30-minute call. Alternative: email hola@tubot.es. Contact form: https://tubot.es/contact
+
+Profiles: Instagram https://instagram.com/tubot.es, LinkedIn https://www.linkedin.com/company/tubot-es/, Facebook https://www.facebook.com/people/Tubot/61580663410749/, reviews on Trustpilot https://www.trustpilot.com/review/tubot.es
 
 ## Pages on tubot.es
 
-- [Tubot, AI for Sales and Support (Home)](https://tubot.es): what Tubot does with your WhatsApp and Instagram, outward and inward processes, integrations, pricing and FAQs. In English: https://tubot.es/en. In Catalan: https://tubot.es/ca
-- [AI setter for WhatsApp](https://tubot.es/setter-ia): the setter that answers within seconds, qualifies and books on your usual WhatsApp number.
-- [AI setter for Instagram](https://tubot.es/setter-instagram): the same setter in the direct messages of your professional Instagram account. Instagram only or Instagram plus WhatsApp.
-- [Custom WhatsApp automation](https://tubot.es/automatizacion-whatsapp): quotes, appointments, bookings and orders, documents, incidents and an internal bot, with your process on an engine that already works.
+- [Tubot, WhatsApp AI agent for service businesses (Home)](https://tubot.es): what the agent does step by step, sector selector, figures for the owner, integrations, pricing and FAQs. In English: https://tubot.es/en. In Catalan: https://tubot.es/ca
+- [AI receptionist for pest control companies](https://tubot.es/recepcionista-ia-plagas): replies, quotes by pest, surface and town, and creates the appointment in Evisane.
+- [AI receptionist for HVAC and boilers](https://tubot.es/recepcionista-ia-climatizacion): collects the fault, quotes the diagnostic visit and flags emergencies.
+- [AI receptionist for service businesses](https://tubot.es/recepcionista-ia): plumbing, HVAC and electrical; answers call-outs, books the visit and notifies the on-call technician.
+- [AI setter for WhatsApp](https://tubot.es/setter-ia): qualifies leads and books appointments on your usual WhatsApp number.
+- [AI setter for Instagram](https://tubot.es/setter-instagram): the same setter in Instagram direct messages.
+- [WhatsApp automation](https://tubot.es/automatizacion-whatsapp): quotes, appointments, bookings, documents, incidents and an internal bot.
 - [Tubot blog](https://tubot.es/blogs): guides and cases on AI in WhatsApp for SMBs.
 - [Contact](https://tubot.es/contact)
 - [Privacy policy](https://tubot.es/privacy-policy)
